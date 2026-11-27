@@ -41,3 +41,6 @@ services:
       # Render automatically sets PORT; HOST must be 0.0.0.0 for Render
       - key: HOST
         value: 0.0.0.0
+
+      - key: PYTHONPATH
+        value: .

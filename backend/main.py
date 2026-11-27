@@ -3,11 +3,20 @@
 Main FastAPI Application for Government Scheme Eligibility Assistant.
 Connects the grounded RAG engine to REST API endpoints for frontend consumption.
 """
+import sys
+from pathlib import Path
+
+# Ensure both backend/ and project root are at the front of sys.path
+_BACKEND_DIR = Path(__file__).resolve().parent
+_ROOT_DIR = _BACKEND_DIR.parent
+for _p in [str(_BACKEND_DIR), str(_ROOT_DIR)]:
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+
 import os
 import json
 import logging
 from typing import Optional, List, Dict, Any
-from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Query, status
 from fastapi.middleware.cors import CORSMiddleware
