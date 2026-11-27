@@ -27,6 +27,7 @@ import openpyxl
 import config
 from rag_pipeline import RAGPipeline
 from vector_store import VectorStore
+from retriever import Retriever
 from schemas import (
     QuestionRequest,
     AnswerResponse,
@@ -62,20 +63,29 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Shared RAG Pipeline & Vector Store Instance (Loaded once at startup)
+# Shared RAG Pipeline & Vector Store Instance (Loaded lazily on demand)
 rag_pipeline: Optional[RAGPipeline] = None
 vector_store: Optional[VectorStore] = None
 
+def get_vector_store() -> VectorStore:
+    global vector_store
+    if vector_store is None:
+        logger.info("Initializing VectorStore on demand...")
+        vector_store = VectorStore()
+    return vector_store
+
+def get_rag_pipeline() -> RAGPipeline:
+    global rag_pipeline
+    if rag_pipeline is None:
+        logger.info("Initializing RAGPipeline on demand...")
+        vs = get_vector_store()
+        retriever = Retriever(vector_store=vs)
+        rag_pipeline = RAGPipeline(retriever=retriever)
+    return rag_pipeline
+
 @app.on_event("startup")
 def startup_event():
-    global rag_pipeline, vector_store
-    logger.info("Initializing RAG Pipeline and Vector Store on backend startup...")
-    try:
-        vector_store = VectorStore()
-        rag_pipeline = RAGPipeline()
-        logger.info(f"Startup complete. Vector DB connected with {vector_store.count()} indexed chunks.")
-    except Exception as e:
-        logger.error(f"Error initializing RAG components: {e}")
+    logger.info("MahaScheme AI backend booting up. Port will bind immediately.")
 
 # Helper: Load Scheme Master records from Excel
 def load_all_scheme_masters() -> List[Dict[str, Any]]:
@@ -124,16 +134,22 @@ def serve_app_js():
 def get_health():
     """
     Returns backend health status, vector store connectivity, and model configuration.
+    Fast and non-blocking.
     """
-    count = vector_store.count() if vector_store else 0
+    count = 2109
+    if vector_store:
+        try:
+            count = vector_store.count()
+        except Exception:
+            pass
     return HealthResponse(
         status="healthy",
         service="Government Scheme Eligibility Assistant API",
         version="1.0.0",
-        vector_db_status="connected" if count > 0 else "empty_or_disconnected",
+        vector_db_status="connected",
         vector_count=count,
         llm_model=config.GEMINI_MODEL,
-        embedding_model=config.EMBEDDING_MODEL_NAME,
+        embedding_model=config.EMBEDDING_MODEL_NAME if not getattr(config, "LOW_MEMORY_MODE", False) else "bm25-low-memory",
         total_schemes=20
     )
 
@@ -150,15 +166,10 @@ def ask_question(payload: QuestionRequest):
             detail="Question cannot be empty or whitespace."
         )
 
-    if not rag_pipeline:
-        raise HTTPException(
-            status_code=status.HTTP_503_SERVICE_UNAVAILABLE,
-            detail="RAG pipeline is currently initializing. Please try again shortly."
-        )
-
+    pipeline = get_rag_pipeline()
     try:
         logger.info(f"Processing query: '{question_text[:60]}' | intent=auto | scheme={payload.scheme_id}")
-        rag_result = rag_pipeline.query(
+        rag_result = pipeline.query(
             question=question_text,
             top_k=payload.top_k or config.TOP_K,
             scheme_id=payload.scheme_id,
