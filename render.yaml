@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: mahascheme-ai-backend
+    runtime: python
+    region: singapore           # closest to India; change to ohio/oregon as needed
+    plan: free                  # upgrade to starter ($7/mo) for always-on
+
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn backend.main:app --host 0.0.0.0 --port $PORT
+
+    # Health check — Render pings this every 30 s
+    healthCheckPath: /health
+
+    # Environment variables — set the secret values in the Render dashboard
+    # under Environment → Add Environment Variable
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false                 # mark as secret — set manually in dashboard
+
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
+
+      - key: EMBEDDING_MODEL
+        value: paraphrase-multilingual-MiniLM-L12-v2
+
+      - key: CHROMA_DIR
+        value: ./chroma_db
+
+      - key: CHUNK_SIZE
+        value: "500"
+
+      - key: CHUNK_OVERLAP
+        value: "80"
+
+      - key: TOP_K
+        value: "5"
+
+      - key: SIMILARITY_THRESHOLD
+        value: "0.25"
+
+      # Render automatically sets PORT; HOST must be 0.0.0.0 for Render
+      - key: HOST
+        value: 0.0.0.0

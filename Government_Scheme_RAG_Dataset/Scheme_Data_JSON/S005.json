@@ -1,0 +1,217 @@
+{
+  "scheme_id": "S005",
+  "scheme_name": {
+    "en": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+    "mr": "नमो शेतकरी महासन्मान निधी योजना"
+  },
+  "department": {
+    "en": "Department of Agriculture, Government of Maharashtra",
+    "mr": "कृषी विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Agriculture",
+  "brief_description": {
+    "en": "State supplementary income support scheme providing Rs. 6,000 per year in three equal installments to eligible landholding farmer families across Maharashtra, matched alongside the PM-KISAN scheme.",
+    "mr": "पी Concept-किसान योजनेच्या धर्तीवर महाराष्ट्र शासनाकडून पात्र भूधारक शेतकरी कुटुंबांना दरवर्षी ६,००० रुपयांचे अतिरिक्त आर्थिक सहाय्य तीन समान हप्त्यांमध्ये (प्रत्येकी २,००० रु.) थेट बँक खात्यात दिले जाते."
+  },
+  "target_beneficiaries": {
+    "en": "Cultivable landholder farmer families of Maharashtra approved and receiving benefits under the PM-KISAN scheme.",
+    "mr": "पीएम-किसान योजनेअंतर्गत पात्र ठरलेली महाराष्ट्रातील सर्व नोंदणीकृत शेतकरी कुटुंबे."
+  },
+  "status": "Active",
+  "official_portal_url": "https://nsmny.mahait.org",
+  "verification_date": "2026-11-21",
+  "data_source_document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf (p. 1-4); NSMNY_Installment_Distribution_Resolution.pdf (p. 1-3); NSMNY_Citizen_Portal_Homepage_and_Guidelines.pdf (p. 1)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S005_R01",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Condition_Type": "Landholding",
+      "Field_Name": "land_ownership",
+      "Operator": "==",
+      "Condition_Value_EN": "Cultivable Landholder in Maharashtra",
+      "Condition_Value_MR": "महाराष्ट्रात स्वतःच्या नावावर वहितीयोग्य शेतजमीन (७/१२ धारक)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Farmer must own cultivable agricultural land registered in the state land records.",
+      "Rule_Description_MR": "शेतकऱ्याच्या नावावर महसूल दप्तरी नोंदणीकृत वहितीयोग्य शेतजमीन असणे आवश्यक आहे.",
+      "Source_Document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S005_R02",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Condition_Type": "Registration",
+      "Field_Name": "pm_kisan_beneficiary",
+      "Operator": "==",
+      "Condition_Value_EN": "Active PM-KISAN Verified Beneficiary",
+      "Condition_Value_MR": "पीएम-किसान योजनेत सक्रिय व पडताळणीकृत लाभार्थी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must be registered, approved, and currently receiving benefits under PM-KISAN.",
+      "Rule_Description_MR": "लाभार्थी हा पीएम-किसान योजनेत पात्र ठरलेला व मान्यताप्राप्त असणे बंधनकारक आहे.",
+      "Source_Document": "NSMNY_Citizen_Portal_Homepage_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Rule_ID": "S005_R03",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Condition_Type": "Verification",
+      "Field_Name": "aadhaar_seeding_ekyc",
+      "Operator": "==",
+      "Condition_Value_EN": "Land Seeding & e-KYC Completed",
+      "Condition_Value_MR": "जमीन नोंदणी (Land Seeding) व आधार ई-केवायसी पूर्ण",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must complete Aadhaar e-KYC and have land records linked and NPCI bank account mapped.",
+      "Rule_Description_MR": "आधार ई-केवायसी, बँक खात्याशी आधार जोडणी आणि जमिनीच्या नोंदींचे प्रमाणीकरण पूर्ण असावे.",
+      "Source_Document": "NSMNY_Installment_Distribution_Resolution.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S005_R04",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Condition_Type": "Exclusion",
+      "Field_Name": "institutional_and_taxpayer_exclusion",
+      "Operator": "==",
+      "Condition_Value_EN": "No Income Tax Payees or Govt Employees",
+      "Condition_Value_MR": "आयकर भरणारे व शासकीय/निमशासकीय कर्मचारी अपात्र",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "Yes",
+      "Rule_Description_EN": "Income tax payees in previous assessment year, constitutional post holders, serving/retired government employees, and institutional landholders are excluded.",
+      "Rule_Description_MR": "संस्थात्मक जमीनधारक, घटनात्मक पद धारण केलेल्या व्यक्ती, सेवारत किंवा निवृत्त सरकारी कर्मचारी आणि मागील वर्षात आयकर भरलेले व्यक्ती अपात्र आहेत.",
+      "Source_Document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S005_B01",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Benefit_Type": "Direct Benefit Transfer",
+      "Benefit_Description_EN": "Cash assistance of Rs. 6,000 per year per eligible farmer family paid in three equal installments of Rs. 2,000 each via DBT.",
+      "Benefit_Description_MR": "पात्र शेतकरी कुटुंबाला दरवर्षी रु. ६,००० चे आर्थिक सहाय्य (प्रत्येकी रु. २,००० चे तीन हप्ते) थेट बँक खात्यात.",
+      "Amount_Value": "6000",
+      "Currency": "INR",
+      "Frequency": "Three Installments per Year (Rs. 2,000 each)",
+      "Duration": "Ongoing annual support",
+      "Conditions_EN": "Linked with PM-KISAN; Aadhaar-seeded bank account and land seeding verified.",
+      "Conditions_MR": "पीएम-किसान योजनेच्या हप्त्यांसोबत डीबीटीद्वारे वितरण.",
+      "Maximum_Limit": "Rs. 6,000 per family per year",
+      "Source_Document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S005_D01",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Document_Name_EN": "7/12 and 8A Land Extract",
+      "Document_Name_MR": "शेतीचा ७/१२ व ८-अ उतारा",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of agricultural land ownership",
+      "Condition_Under_Which_Required_MR": "शेतजमीन मालकी सिद्ध करण्यासाठी",
+      "Issuing_Authority_EN": "Revenue Department (Talathi / Mahabhulekh)",
+      "Issuing_Authority_MR": "महसूल विभाग (तलाठी)",
+      "Document_Description_Notes": "Computerized digitally signed land record.",
+      "Source_Document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S005_D02",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Document_Name_EN": "Aadhaar Card with NPCI Bank Linkage",
+      "Document_Name_MR": "एनपीसीआय (NPCI) संलग्न आधार कार्ड व बँक खाते",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "For biometric e-KYC and DBT transfer",
+      "Condition_Under_Which_Required_MR": "डीबीटी हस्तांतरणासाठी",
+      "Issuing_Authority_EN": "UIDAI & Bank",
+      "Issuing_Authority_MR": "युआयडीएआय व बँक",
+      "Document_Description_Notes": "Bank account must be DBT active and mapped on NPCI Aadhaar mapper.",
+      "Source_Document": "NSMNY_Citizen_Portal_Homepage_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S005_APP",
+    "Scheme_ID": "S005",
+    "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+    "Application_Mode": "Online / Automatic Convergence",
+    "Application_Portal_Name": "NSMNY Portal / PM-KISAN",
+    "Application_Portal_URL": "https://nsmny.mahait.org",
+    "Application_Steps_EN": "1. Farmers already registered and verified on PM-KISAN are automatically mapped into NSMNY.\n2. Beneficiaries must complete e-KYC on the PM-KISAN / NSMNY portal.\n3. Ensure agricultural land seeding is completed with Revenue Department via Talathi.\n4. Ensure bank account is active with Aadhaar seeding and NPCI DBT enabled.\n5. Installment funds are disbursed directly to bank account via PFMS/Aadhaar DBT.",
+    "Application_Steps_MR": "१. पीएम-किसान योजनेत पात्र असलेल्या शेतकऱ्यांचा डेटा आपोआप या योजनेत समाविष्ट केला जातो.\n२. शेतकऱ्यांनी आधार ई-केवायसी पूर्ण करून घेणे आवश्यक आहे.\n३. तलाठ्याकडून जमिनीच्या ७/१२ ची नोंदणी (Land Seeding) प्रमाणीकृत असावी.\n४. बँक खात्याशी आधार जोडणी व एनपीसीआय मॅपिंग सक्रिय असावे.\n५. शासनाकडून हप्ता जाहीर झाल्यावर रक्कम थेट बँक खात्यात जमा होते.",
+    "Required_Forms": "PM-KISAN Registration / NSMNY Verification Form",
+    "Application_Fee": "Free (No fee)",
+    "Application_Deadline": "Continuous scheme; e-KYC required before each installment cycle",
+    "Renewal_Process_EN": "Continuous eligibility subject to land ownership and active e-KYC status.",
+    "Renewal_Process_MR": "वार्षिक ई-केवायसी व जमीन मालकी अबाधित असेपर्यंत दरवर्षी लाभ चालू राहतो.",
+    "Responsible_Officer_Department": "Commissioner of Agriculture, Maharashtra State & District Superintending Agriculture Officer (SAO)",
+    "Source_Document": "NSMNY_Official_Government_Resolution_15-06-2023.pdf",
+    "Source_Page_Reference": "p. 3-4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S005_Q01",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Question_EN": "How much financial assistance is given under Namo Shetkari Mahasanman Nidhi Yojana?",
+      "Question_MR": "नमो शेतकरी महासन्मान निधी योजनेअंतर्गत किती आर्थिक सहाय्य दिले जाते?",
+      "Answer_EN": "Eligible farmers receive Rs. 6,000 per year in three equal installments of Rs. 2,000 each via DBT, in addition to the Rs. 6,000 received under PM-KISAN (totaling Rs. 12,000/year).",
+      "Answer_MR": "पात्र शेतकऱ्यांना पीएम-किसान योजनेच्या ६,००० रुपयांव्यतिरिक्त महाराष्ट्र शासनाकडून वार्षिक रु. ६,००० (प्रत्येकी रु. २,००० चे तीन हप्ते) दिले जातात; म्हणजेच शेतकऱ्याला एकूण रु. १२,००० प्रतिवर्ष मिळतात.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "NSMNY_Official_Government_Resolution_15-06-2023.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S005_Q02",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Question_EN": "Do I need to submit a separate application if I am already receiving PM-KISAN benefits?",
+      "Question_MR": "मला आधीपासून पीएम-किसानचा लाभ मिळत असल्यास नमो शेतकरी योजनेसाठी वेगळा अर्ज करावा लागेल का?",
+      "Answer_EN": "No separate application is needed. Farmers registered and receiving PM-KISAN in Maharashtra are automatically verified and credited with NSMNY benefits provided their e-KYC and land seeding are active.",
+      "Answer_MR": "नाही. पीएम-किसानचे हप्ते मिळत असणाऱ्या शेतकऱ्यांना वेगळा अर्ज करण्याची गरज नाही; त्यांची माहिती थेट घेऊन ई-केवायसी व जमीन नोंदणी पूर्ण असल्यास लाभ दिला जातो.",
+      "Topic_Category": "Application",
+      "Source_Reference": "NSMNY_Citizen_Portal_Homepage_and_Guidelines.pdf (p. 1)"
+    },
+    {
+      "FAQ_ID": "S005_Q03",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Question_EN": "Why did an eligible farmer not receive the NSMNY installment?",
+      "Question_MR": "पात्र शेतकऱ्याला नमो शेतकरी योजनेचा हप्ता का जमा झाला नसेल?",
+      "Answer_EN": "Common reasons include incomplete Aadhaar e-KYC, land records not seeded with revenue department, or bank account not linked with Aadhaar/NPCI mapper.",
+      "Answer_MR": "आधार ई-केवायसी अपूर्ण असणे, जमिनीची नोंद (Land Seeding) महसूल दप्तरी पूर्ण नसणे, किंवा बँक खात्याशी आधार संलग्न (NPCI mapped) नसणे ही मुख्य कारणे असतात.",
+      "Topic_Category": "General",
+      "Source_Reference": "NSMNY_Installment_Distribution_Resolution.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S005_Q04",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Question_EN": "Are income tax paying farmers eligible for NSMNY?",
+      "Question_MR": "आयकर भरणारे शेतकरी नमो शेतकरी योजनेसाठी पात्र आहेत का?",
+      "Answer_EN": "No. Any farmer or family member who paid income tax in the last assessment year is excluded from both PM-KISAN and NSMNY.",
+      "Answer_MR": "नाही. मागील वर्षात आयकर भरलेले शेतकरी अथवा त्यांचे कुटुंब सदस्य या योजनेसाठी अपात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "NSMNY_Official_Government_Resolution_15-06-2023.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S005_Q05",
+      "Scheme_ID": "S005",
+      "Scheme_Name": "Namo Shetkari Mahasanman Nidhi Yojana (NSMNY)",
+      "Question_EN": "Where can farmers check their NSMNY beneficiary payment status?",
+      "Question_MR": "शेतकरी त्यांचे पेमेंट स्टेटस कोठे तपासू शकतात?",
+      "Answer_EN": "Farmers can verify their status on the official portal nsmny.mahait.org using their Aadhaar Number or PM-KISAN Registration Number.",
+      "Answer_MR": "शेतकरी अधिकृत पोर्टल nsmny.mahait.org वर जाऊन आपला आधार क्रमांक अथवा पीएम-किसान नोंदणी क्रमांक टाकून स्थिती तपासू शकतात.",
+      "Topic_Category": "Application",
+      "Source_Reference": "NSMNY_Citizen_Portal_Homepage_and_Guidelines.pdf (p. 1)"
+    }
+  ]
+}

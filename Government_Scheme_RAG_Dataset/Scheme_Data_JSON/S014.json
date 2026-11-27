@@ -1,0 +1,216 @@
+{
+  "scheme_id": "S014",
+  "scheme_name": {
+    "en": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+    "mr": "श्रावणबाळ सेवा राज्य निवृत्तीवेतन योजना"
+  },
+  "department": {
+    "en": "Social Justice and Special Assistance Department, Maharashtra",
+    "mr": "सामाजिक न्याय व विशेष सहाय्य विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Senior Citizens Welfare",
+  "brief_description": {
+    "en": "Social security pension scheme providing Rs. 1,500 per month to destitute and impoverished senior citizens aged 65 years and above in Maharashtra under two categories (BPL list and income up to Rs. 21,000/year).",
+    "mr": "६५ वर्षे व त्यावरील निराधार, गरीब ज्येष्ठ नागरिकांना सन्मानपूर्वक जगण्यासाठी दरमहा रु. १,५०० चे निवृत्तीवेतन देणारी सामाजिक सुरक्षा योजना (गट अ: दारिद्र्यरेषेखालील; गट ब: वार्षिक उत्पन्न रु. २१,००० पर्यंत असणारे)."
+  },
+  "target_beneficiaries": {
+    "en": "Destitute elderly citizens aged 65 years and above who are 15-year residents of Maharashtra with annual family income up to Rs. 21,000 (Category B) or in Central BPL list (Category A).",
+    "mr": "महाराष्ट्रात किमान १५ वर्षे वास्तव्य असणारे ६५ वर्षे व त्यावरील निराधार वृद्ध (वार्षिक उत्पन्न रु. २१,००० पर्यंत किंवा बीपीएल यादीत नाव असणारे)."
+  },
+  "status": "Active",
+  "official_portal_url": "https://sjsa.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "SJSA_Department_Schemes_Directory.pdf (p. 1-3); Aaple_Sarkar_Social_Justice_Services.pdf (p. 1-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S014_R01",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Condition_Type": "Age",
+      "Field_Name": "age",
+      "Operator": ">=",
+      "Condition_Value_EN": "65 years and above",
+      "Condition_Value_MR": "६५ वर्षे किंवा त्याहून अधिक",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must have attained at least 65 years of age.",
+      "Rule_Description_MR": "अर्जदाराचे वय किमान ६५ वर्षे पूर्ण असणे आवश्यक आहे.",
+      "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S014_R02",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Condition_Type": "Residency",
+      "Field_Name": "residence_years",
+      "Operator": ">=",
+      "Condition_Value_EN": "15 Years Residence in Maharashtra",
+      "Condition_Value_MR": "महाराष्ट्रात किमान १५ वर्षे सलग वास्तव्य",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must be a permanent resident of Maharashtra for at least 15 continuous years.",
+      "Rule_Description_MR": "अर्जदार किमान १५ वर्षांपासून महाराष्ट्रात राहत असल्याचा दाखला आवश्यक आहे.",
+      "Source_Document": "Aaple_Sarkar_Social_Justice_Services.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S014_R03",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 21,000 per annum (Category B) or BPL Listed (Category A)",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. २१,००० पर्यंत (गट ब) अथवा बीपीएल यादीत नाव (गट अ)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Family annual income must not exceed Rs. 21,000 (Category B), or applicant must be listed in Central BPL survey list (Category A).",
+      "Rule_Description_MR": "कौटुंबिक वार्षिक उत्पन्न रु. २१,००० च्या मर्यादेत असावे किंवा केंद्र शासनाच्या दारिद्र्यरेषेखालील (BPL) यादीत नोंद असावी.",
+      "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S014_B01",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Benefit_Type": "Monthly Pension",
+      "Benefit_Description_EN": "Monthly pension of Rs. 1,500 deposited directly into the bank / post office account of eligible senior citizen.",
+      "Benefit_Description_MR": "दरमहा रु. १,५०० चे निवृत्तीवेतन थेट ज्येष्ठ नागरिकाच्या बँक किंवा पोस्ट खात्यात जमा केले जाते.",
+      "Amount_Value": "1500",
+      "Currency": "INR",
+      "Frequency": "Monthly",
+      "Duration": "Lifetime / as long as eligible",
+      "Conditions_EN": "Age 65+, destitute, income <= 21,000 or central BPL listed.",
+      "Conditions_MR": "६५ वर्षे वय, उत्पन्न रु. २१,००० च्या आत किंवा बीपीएल यादीत नाव.",
+      "Maximum_Limit": "Rs. 1,500 per month (Rs. 18,000/year)",
+      "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S014_D01",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Document_Name_EN": "Age Proof (65+ years) (Aadhaar / Voter ID / Birth Certificate)",
+      "Document_Name_MR": "वयाचा पुरावा (६५ वर्षे पूर्ण) (आधार / मतदान कार्ड / शाळा सोडल्याचा दाखला)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of senior citizen status",
+      "Condition_Under_Which_Required_MR": "ज्येष्ठ नागरिक पुरावा",
+      "Issuing_Authority_EN": "Competent Authority",
+      "Issuing_Authority_MR": "सक्षम प्राधिकरण",
+      "Document_Description_Notes": "Clearly demonstrating completion of 65 years.",
+      "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Doc_Checklist_ID": "S014_D02",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Document_Name_EN": "15-Year Maharashtra Residence / Domicile Certificate",
+      "Document_Name_MR": "१५ वर्षे वास्तव्याचा दाखला / अधिवास प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Verifying 15 years state residency",
+      "Condition_Under_Which_Required_MR": "किमान १५ वर्षे महाराष्ट्रात वास्तव्याचा पुरावा",
+      "Issuing_Authority_EN": "Tahsildar / Sub-Divisional Officer",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Revenue certificate of long-term residence.",
+      "Source_Document": "Aaple_Sarkar_Social_Justice_Services.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Doc_Checklist_ID": "S014_D03",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Document_Name_EN": "Income Certificate (<= Rs. 21,000) or BPL Certificate",
+      "Document_Name_MR": "उत्पन्न प्रमाणपत्र (रु. २१,००० पर्यंत) अथवा बीपीएल दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Destitute income verification",
+      "Condition_Under_Which_Required_MR": "निराधार उत्पन्न मर्यादा पडताळणी",
+      "Issuing_Authority_EN": "Tahsildar",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Proof that annual family income does not exceed Rs. 21,000.",
+      "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S014_APP",
+    "Scheme_ID": "S014",
+    "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+    "Application_Mode": "Offline / Aaple Sarkar Portal",
+    "Application_Portal_Name": "Aaple Sarkar / Taluka Tehsil Office",
+    "Application_Portal_URL": "https://aaplesarkar.mahaonline.gov.in",
+    "Application_Steps_EN": "1. Collect application form from Taluka Tehsil Office (Sanjay Gandhi Yojana Section) or apply online on Aaple Sarkar.\n2. Fill applicant details and attach age proof (65+), 15-year residence certificate, and income certificate (<= Rs. 21,000).\n3. Submit to Nayab Tahsildar / Sanjay Gandhi Yojana clerk.\n4. Application scrutinized by Taluka Sanjay Gandhi Yojana Committee headed by Tahsildar / MLA committee.\n5. Upon sanction, monthly pension of Rs. 1,500 disbursed directly to bank account via DBT.",
+    "Application_Steps_MR": "१. तहसील कार्यालयातील संजय गांधी योजना शाखेतून अर्ज घ्या अथवा 'आपले सरकार' पोर्टलवर ऑनलाइन भरा.\n२. ६५ वर्षे वयाचा पुरावा, १५ वर्षे वास्तव्याचा दाखला व उत्पन्न दाखला (रु. २१,००० च्या आत) जोडा.\n३. तहसील कार्यालयात अर्ज सादर केल्यानंतर संजय गांधी निराधार समितीसमोर मंजुरीसाठी ठेवला जातो.\n४. समितीच्या मान्यतेनंतर दरमहा रु. १,५०० चे निवृत्तीवेतन थेट बँक खात्यात सुरू होते.",
+    "Required_Forms": "Shravanbal Yojana Application Form (Form A / B)",
+    "Application_Fee": "Free (Nominal portal kiosk fee if applied via CSC/Setu Kendra)",
+    "Application_Deadline": "Open throughout the year",
+    "Renewal_Process_EN": "Annual submission of Life Certificate (Jeevan Praman Patra) in November/December to Tehsil office/Bank.",
+    "Renewal_Process_MR": "दरवर्षी नोव्हेंबर/डिसेंबर महिन्यात बँक अथवा तहसील कार्यालयात हयात प्रमाणपत्र (Life Certificate) सादर करणे बंधनकारक आहे.",
+    "Responsible_Officer_Department": "Tahsildar & President, Sanjay Gandhi Yojana Committee",
+    "Source_Document": "SJSA_Department_Schemes_Directory.pdf",
+    "Source_Page_Reference": "p. 3-4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S014_Q01",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Question_EN": "How much pension is given under Shravanbal Seva Rajya Nivruttivetan Yojana?",
+      "Question_MR": "श्रावणबाळ योजनेअंतर्गत दरमहा किती पेन्शन मिळते?",
+      "Answer_EN": "Eligible destitute senior citizens receive a monthly pension of Rs. 1,500 per month credited directly into their bank or post office account.",
+      "Answer_MR": "पात्र निराधार वृद्ध नागरिकांना दरमहा रु. १,५०० चे निवृत्तीवेतन थेट त्यांच्या बँक किंवा पोस्ट खात्यात दिले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "SJSA_Department_Schemes_Directory.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S014_Q02",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Question_EN": "What is the income ceiling for non-BPL elderly under Category B?",
+      "Question_MR": "गट ब मधील दारिद्र्यरेषेखाली नसलेल्या वृद्धांसाठी उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "For Category B beneficiaries, the annual family income must not exceed Rs. 21,000 per annum, and they must have resided in Maharashtra for at least 15 years.",
+      "Answer_MR": "गट ब साठी वार्षिक कौटुंबिक उत्पन्न रु. २१,००० किंवा त्यापेक्षा कमी असावे आणि अर्जदाराचे महाराष्ट्रात सलग १५ वर्षे वास्तव्य असावे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Aaple_Sarkar_Social_Justice_Services.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S014_Q03",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Question_EN": "Is submission of a Life Certificate (Jeevan Praman) mandatory every year?",
+      "Question_MR": "दरवर्षी हयात प्रमाणपत्र सादर करणे बंधनकारक आहे का?",
+      "Answer_EN": "Yes, pensioners must submit a Life Certificate annually (usually in November/December) at the bank or tehsil office to maintain continuous pension disbursement.",
+      "Answer_MR": "होय, निवृत्तीवेतन सुरू राहण्यासाठी दरवर्षी नोव्हेंबर-डिसेंबर महिन्यात बँक किंवा तहसील कार्यालयात हयात प्रमाणपत्र देणे बंधनकारक असते.",
+      "Topic_Category": "Renewal",
+      "Source_Reference": "SJSA_Department_Schemes_Directory.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S014_Q04",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Question_EN": "What is the difference between Category A and Category B under Shravanbal Yojana?",
+      "Question_MR": "श्रावणबाळ योजनेच्या गट अ आणि गट ब मध्ये काय फरक आहे?",
+      "Answer_EN": "Category A covers elderly whose names are included in the Central BPL survey list; Category B covers destitute elderly not in the BPL list but with annual family income up to Rs. 21,000.",
+      "Answer_MR": "गट अ मध्ये केंद्र शासनाच्या बीपीएल यादीत नाव असणाऱ्या वृद्धांचा समावेश होतो; गट ब मध्ये बीपीएल नसलेल्या परंतु वार्षिक उत्पन्न रु. २१,००० च्या आत असणाऱ्या निराधारांचा समावेश होतो.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Department_Schemes_Directory.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S014_Q05",
+      "Scheme_ID": "S014",
+      "Scheme_Name": "Shravanbal Seva Rajya Nivruttivetan Yojana",
+      "Question_EN": "Where is the Shravanbal pension application submitted?",
+      "Question_MR": "श्रावणबाळ योजनेचा अर्ज कोठे जमा करावा लागतो?",
+      "Answer_EN": "Applications are submitted to the Sanjay Gandhi Branch at the local Taluka Tehsil Office or online via Aaple Sarkar portal.",
+      "Answer_MR": "स्थानिक तालुका तहसील कार्यालयातील संजय गांधी योजना शाखेत अथवा 'आपले सरकार' पोर्टलवर ऑनलाइन अर्ज सादर करता येतो.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Aaple_Sarkar_Social_Justice_Services.pdf (p. 3)"
+    }
+  ]
+}

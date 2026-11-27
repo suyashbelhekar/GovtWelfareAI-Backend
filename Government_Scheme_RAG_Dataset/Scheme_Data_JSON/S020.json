@@ -1,0 +1,201 @@
+{
+  "scheme_id": "S020",
+  "scheme_name": {
+    "en": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+    "mr": "पुण्यश्लोक अहिल्यादेवी होळकर घरकुल योजना"
+  },
+  "department": {
+    "en": "Other Backward Bahujan Welfare Department (Dhangar Community Welfare)",
+    "mr": "इतर बहुजन कल्याण विभाग (धनगर समाज कल्याण), महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Housing and Social Welfare",
+  "brief_description": {
+    "en": "Special targeted housing initiative providing pucca homes and sheep shelter convergence to homeless and nomadic families belonging to the Dhangar community (NT-C) across Maharashtra.",
+    "mr": "पारंपरिक मेंढपाळ, भटक्या व बेघर धनगर समाजातील (भटक्या जमाती-क / NT-C) कुटुंबांना हक्काचे पक्के घरकुल बांधून देण्यासाठी विशेष निधी व सहाय्य देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Homeless families and traditional sheep rearers belonging strictly to the Dhangar community (NT-C / Bhatkya Jamati-C) in Maharashtra.",
+    "mr": "महाराष्ट्र राज्यातील धनगर समाजातील (भटक्या जमाती-क) बेघर व कच्च्या घरात राहणारे मेंढपाळ व नागरिक."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mdd.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf (p. 1-3); Dhangar_Gharkul_District_Implementation_GR.pdf (p. 1-2); OBC_Bahujan_Kalyan_Department_Overview.pdf (p. 1-4)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S020_R01",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Condition_Type": "Community",
+      "Field_Name": "community_subcaste",
+      "Operator": "==",
+      "Condition_Value_EN": "Dhangar Community (NT-C / Bhatkya Jamati-C)",
+      "Condition_Value_MR": "धनगर समाज (भटक्या जमाती-क)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must belong strictly to the Dhangar community (NT-C / Nomadic Tribe C).",
+      "Rule_Description_MR": "लाभार्थी हा धनगर समाजातील (NT-C प्रवर्ग) असणे अनिवार्य आहे.",
+      "Source_Document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S020_R02",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Condition_Type": "Housing_Status",
+      "Field_Name": "houseless_or_nomadic",
+      "Operator": "==",
+      "Condition_Value_EN": "Houseless or Living in Temporary Shelter / Hut",
+      "Condition_Value_MR": "बेघर, पाल किंवा कच्च्या झोपडीत राहणारे पारंपारिक मेंढपाळ",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Must be houseless, traditional sheep rearer, living in temporary tents/pals or kutcha structures.",
+      "Rule_Description_MR": "स्वतःचे पक्के घर नसणारे व भटकंती करणारे किंवा पालात राहणारे मेंढपाळ कुटुंब.",
+      "Source_Document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S020_R03",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 1,20,000 per annum",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. १,२०,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income must not exceed Rs. 1,20,000 in rural areas.",
+      "Rule_Description_MR": "कुटुंबाचे वार्षिक उत्पन्न रु. १,२०,००० च्या मर्यादेत असावे.",
+      "Source_Document": "Dhangar_Gharkul_District_Implementation_GR.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S020_B01",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Benefit_Type": "Housing Grant Subsidy",
+      "Benefit_Description_EN": "Housing grant of Rs. 1,20,000 + MGNREGA wage component + Rs. 12,000 toilet assistance (total ~Rs. 1,56,000) for Dhangar community beneficiaries, with optional sheep shed integration.",
+      "Benefit_Description_MR": "धनगर समाजातील लाभार्थ्यांसाठी रु. १,२०,००० + मनरेगा मजुरी + शौचालय अनुदान (एकूण रु. १.५६ लाख) आणि मेंढी गोठ्यासाठी अभिसरण सहाय्य.",
+      "Amount_Value": "156000 to 250000",
+      "Currency": "INR",
+      "Frequency": "Four Installments",
+      "Duration": "Construction period",
+      "Conditions_EN": "Dhangar (NT-C) beneficiary; 269 sq. ft. pucca house.",
+      "Conditions_MR": "धनगर समाजाचा लाभार्थी; २६९ चौ.फूट पक्के बांधकाम.",
+      "Maximum_Limit": "Rs. 2,50,000",
+      "Source_Document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S020_D01",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Document_Name_EN": "Dhangar Community (NT-C) Caste Certificate",
+      "Document_Name_MR": "धनगर समाज (भटक्या जमाती-क) जात प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Dhangar community verification",
+      "Condition_Under_Which_Required_MR": "धनगर समाज पडताळणी",
+      "Issuing_Authority_EN": "Sub-Divisional Officer",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी",
+      "Document_Description_Notes": "NT-C Dhangar caste proof.",
+      "Source_Document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S020_D02",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Document_Name_EN": "Houseless / Kutcha House Certificate by Gram Sevak",
+      "Document_Name_MR": "बेघर अथवा कच्च्या पालात राहत असल्याचा ग्रामसेवकाचा दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Verifying lack of pucca home",
+      "Condition_Under_Which_Required_MR": "पक्के घर नसल्याची खात्री",
+      "Issuing_Authority_EN": "Gram Sevak / Talathi",
+      "Issuing_Authority_MR": "ग्रामसेवक / तलाठी",
+      "Document_Description_Notes": "Confirms nomadic / houseless status.",
+      "Source_Document": "Dhangar_Gharkul_District_Implementation_GR.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S020_APP",
+    "Scheme_ID": "S020",
+    "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+    "Application_Mode": "Panchayat Samiti / District Office",
+    "Application_Portal_Name": "Other Backward Bahujan Welfare Directorate / MahaAwaas",
+    "Application_Portal_URL": "https://mdd.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Dhangar community applicant submits application to Gram Panchayat or Block Development Officer (Panchayat Samiti).\n2. Attach NT-C caste certificate, houseless verification certificate, income certificate, and land/site document.\n3. Gram Sabha passes resolution affirming applicant's houseless status and community membership.\n4. District Level Committee sanctions housing quota for the Dhangar community.\n5. Subsidy released in 4 construction installments through DBT onto AwaasSoft monitoring.",
+    "Application_Steps_MR": "१. धनगर समाजातील लाभार्थ्याने ग्रामपंचायत किंवा पंचायत समितीच्या गट विकास अधिकाऱ्यांकडे अर्ज सादर करावा.\n२. एनटी-क जात दाखला, बेघर दाखला, उत्पन्न दाखला व जागेचा कागद जोडावा.\n३. ग्रामसभेत ठराव मंजूर करून प्रस्ताव जिल्हास्तरीय समितीकडे पाठवला जातो.\n४. मंजुरी मिळाल्यानंतर कामाच्या टप्प्यांनुसार ४ हप्त्यांमध्ये अनुदान बँक खात्यात जमा होते.",
+    "Required_Forms": "Ahilyadevi Holkar Gharkul Application Form",
+    "Application_Fee": "Free",
+    "Application_Deadline": "Continuous based on district target allocations",
+    "Renewal_Process_EN": "Not applicable (One-time house grant).",
+    "Renewal_Process_MR": "लागू नाही.",
+    "Responsible_Officer_Department": "Assistant Commissioner, Other Backward Bahujan Welfare & BDO Panchayat Samiti",
+    "Source_Document": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf",
+    "Source_Page_Reference": "p. 3"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S020_Q01",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Question_EN": "Who is eligible for Punyashlok Ahilyadevi Holkar Gharkul Yojana?",
+      "Question_MR": "पुण्यश्लोक अहिल्यादेवी होळकर घरकुल योजनेसाठी कोण पात्र आहे?",
+      "Answer_EN": "Homeless families and traditional nomadic sheep rearers belonging strictly to the Dhangar community (NT-C / Nomadic Tribe C) in Maharashtra with annual income up to Rs. 1,20,000 in rural areas.",
+      "Answer_MR": "महाराष्ट्र राज्यातील धनगर समाजातील (NT-C प्रवर्ग) बेघर व पालात राहणारे पारंपरिक मेंढपाळ व नागरिक (वार्षिक उत्पन्न रु. १,२०,००० पर्यंत).",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S020_Q02",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Question_EN": "What is the financial subsidy under Punyashlok Ahilyadevi Holkar Gharkul Yojana?",
+      "Question_MR": "या योजनेअंतर्गत किती घरकुल अनुदान दिले जाते?",
+      "Answer_EN": "In rural areas, total assistance is ~Rs. 1,56,000 (Rs. 1,20,000 base + MGNREGA wages + Rs. 12,000 toilet grant); in urban areas, subsidy is up to Rs. 2,50,000.",
+      "Answer_MR": "ग्रामीण भागात एकूण सुमारे रु. १,५६,००० (घरकुल रु. १.२० लाख + मनरेगा मजुरी + शौचालय); आणि नागरी भागात रु. २,५०,००० पर्यंत अनुदान दिले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S020_Q03",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Question_EN": "Where should Dhangar community members apply for this scheme?",
+      "Question_MR": "धनगर समाजातील बांधवांनी या योजनेसाठी कोठे अर्ज करावा?",
+      "Answer_EN": "Applications should be submitted to the local Gram Panchayat or Block Development Officer (BDO) at the Panchayat Samiti, or through the Other Backward Bahujan Welfare district office.",
+      "Answer_MR": "स्थानिक ग्रामपंचायत अथवा पंचायत समितीच्या गट विकास अधिकाऱ्यांकडे (BDO) किंवा जिल्हा सहायक आयुक्त, इतर बहुजन कल्याण कार्यालयात अर्ज सादर करावा.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Dhangar_Gharkul_District_Implementation_GR.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S020_Q04",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Question_EN": "Is sheep shed assistance combined with the house construction?",
+      "Question_MR": "घरकुलासोबत मेंढी गोठ्यासाठी अतिरिक्त सहाय्य मिळते का?",
+      "Answer_EN": "Yes, through convergence with Rural Development and MGNREGA schemes, beneficiary sheep rearers are assisted in building an adjoining protective sheep shed.",
+      "Answer_MR": "होय, मनरेगा व ग्रामीण विकास योजनांच्या अभिसरणातून मेंढपाळ लाभार्थ्यांना मेंढ्यांच्या संरक्षणासाठी स्वतंत्र गोठा बांधण्यास सहाय्य केले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Dhangar_Ahilyadevi_Holkar_Gharkul_Official_GR_06-09-2019.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S020_Q05",
+      "Scheme_ID": "S020",
+      "Scheme_Name": "Punyashlok Ahilyadevi Holkar Gharkul Yojana",
+      "Question_EN": "What proof is required if a nomadic shepherd family does not have a caste certificate in their immediate possession?",
+      "Question_MR": "भटक्या मेंढपाळाकडे तात्काळ जात दाखला उपलब्ध नसल्यास काय तरतूद आहे?",
+      "Answer_EN": "Special facilitation camps are organized by District Revenue Authorities and the Other Backward Bahujan Welfare Department to verify community ancestry and issue NT-C certificates on priority.",
+      "Answer_MR": "महसूल विभाग व इतर बहुजन कल्याण विभागामार्फत विशेष शिबिरे घेऊन पुराव्यांची तपासणी करून प्राधान्याने धनगर (NT-C) जात प्रमाणपत्र देण्याची तरतूद आहे.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "Dhangar_Gharkul_District_Implementation_GR.pdf (p. 2)"
+    }
+  ]
+}

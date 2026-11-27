@@ -1,0 +1,232 @@
+{
+  "scheme_id": "S019",
+  "scheme_name": {
+    "en": "Modi Awas Gharkul Yojana",
+    "mr": "मोदी आवास घरकुल योजना"
+  },
+  "department": {
+    "en": "Other Backward Bahujan Welfare Department (OBC, VJNT, SBC)",
+    "mr": "इतर बहुजन कल्याण विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Housing and Social Welfare",
+  "brief_description": {
+    "en": "Dedicated housing initiative sanctioned to construct 10 Lakh pucca houses over 3 years for eligible homeless and kutcha-dwelling families of Other Backward Classes (OBC), VJNT, and SBC communities.",
+    "mr": "इतर मागास प्रवर्ग (इमाव), विमुक्त जाती व भटक्या जमाती (विजाभज) आणि विशेष मागास प्रवर्ग (विमाप्र) या घटकातील बेघर कुटुंबांसाठी ३ वर्षांत १० लाख पक्की घरे बांधण्याचे उद्दिष्ट असणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Homeless families belonging to Other Backward Classes (OBC), VJNT, and SBC categories residing in Maharashtra for 15+ years.",
+    "mr": "महाराष्ट्रात १५ वर्षे वास्तव्यास असणारे इतर मागास प्रवर्ग (ओबीसी), विजाभज व विमाप्र प्रवर्गातील बेघर लाभार्थी."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mdd.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf (p. 1-6); Modi_Awas_Targets_and_Implementation_GR_2023-24.pdf (p. 1-5); OBC_Bahujan_Kalyan_Department_Portal.pdf (p. 1-4)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S019_R01",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "in",
+      "Condition_Value_EN": "OBC / VJNT / SBC",
+      "Condition_Value_MR": "इतर मागास वर्ग (OBC), विमुक्त जाती व भटक्या जमाती (VJNT), विशेष मागास प्रवर्ग (SBC)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must belong to Other Backward Classes (OBC), VJNT, or Special Backward Class (SBC) category.",
+      "Rule_Description_MR": "लाभार्थी ओबीसी, विजाभज किंवा विमाप्र प्रवर्गातील असणे आवश्यक आहे.",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S019_R02",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Condition_Type": "Residency",
+      "Field_Name": "residence_years",
+      "Operator": ">=",
+      "Condition_Value_EN": "15 Years Residence in Maharashtra",
+      "Condition_Value_MR": "महाराष्ट्रात किमान १५ वर्षे वास्तव्य",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant family must be residing continuously in Maharashtra for at least 15 years.",
+      "Rule_Description_MR": "अर्जदार किमान १५ वर्षांपासून महाराष्ट्राचा रहिवासी असणे आवश्यक आहे.",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S019_R03",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rural: <= Rs. 1,20,000; Urban: <= Rs. 3,00,000",
+      "Condition_Value_MR": "ग्रामीण: रु. १,२०,००० पर्यंत; नागरी: रु. ३,००,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual income must not exceed Rs. 1,20,000 in rural areas and Rs. 3,00,000 in municipal areas.",
+      "Rule_Description_MR": "वार्षिक कौटुंबिक उत्पन्न ग्रामीण भागात रु. १,२०,००० पेक्षा जास्त नसावे.",
+      "Source_Document": "Modi_Awas_Targets_and_Implementation_GR_2023-24.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Rule_ID": "S019_R04",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Condition_Type": "Exclusion",
+      "Field_Name": "prior_housing_scheme_benefit",
+      "Operator": "==",
+      "Condition_Value_EN": "No Prior Benefit from PMAY, Ramai, or Shabari",
+      "Condition_Value_MR": "पीएमएवाय, रमाई किंवा शबरी योजनेचा आधी लाभ घेतलेला नसावा",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "Yes",
+      "Rule_Description_EN": "Family must not have previously availed any financial assistance from Pradhan Mantri Awas Yojana, Ramai Awas, or Shabari Awas.",
+      "Rule_Description_MR": "कुटुंबाने यापूर्वी कोणत्याही शासकीय घरकुल योजनेचा लाभ घेतलेला नसावा.",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S019_B01",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Benefit_Type": "Housing Grant Subsidy",
+      "Benefit_Description_EN": "Financial grant of Rs. 1,20,000 + MGNREGA labor component (~Rs. 24,000) + Rs. 12,000 toilet grant in rural areas (~Rs. 1,56,000 total) or Rs. 2,50,000 in urban areas for OBC/VJNT/SBC beneficiaries.",
+      "Benefit_Description_MR": "ओबीसी/विजाभज लाभार्थ्यांसाठी घरकुल अनुदान: ग्रामीण भागात रु. १.२० लाख + मनरेगा मजुरी + शौचालय (एकूण रु. १,५६,०००); नागरी भागात रु. २,५०,०००.",
+      "Amount_Value": "156000 to 250000",
+      "Currency": "INR",
+      "Frequency": "Four Installments (Plinth, Lintel, Slab, Completion)",
+      "Duration": "Project completion period",
+      "Conditions_EN": "Must construct minimum 269 sq. ft. pucca house; stage-wise geo-tagged disbursement.",
+      "Conditions_MR": "किमान २६९ चौ.फूट पक्के घर; कामाच्या प्रगतीनुसार थेट बँक खात्यात अनुदान वितरण.",
+      "Maximum_Limit": "Rs. 2,50,000",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 3-4"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S019_D01",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Document_Name_EN": "Caste Certificate (OBC / VJNT / SBC)",
+      "Document_Name_MR": "जात प्रमाणपत्र (इमाव / विजाभज / विमाप्र)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of eligible backward category",
+      "Condition_Under_Which_Required_MR": "प्रवर्ग पडताळणी",
+      "Issuing_Authority_EN": "Sub-Divisional Officer (SDO)",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी",
+      "Document_Description_Notes": "Valid state caste certificate.",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S019_D02",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Document_Name_EN": "15-Year Domicile / Residence Certificate",
+      "Document_Name_MR": "१५ वर्षे वास्तव्याचा दाखला / अधिवास प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "State residence rule",
+      "Condition_Under_Which_Required_MR": "महाराष्ट्रात १५ वर्षे वास्तव्याचा पुरावा",
+      "Issuing_Authority_EN": "Tahsildar",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "15 continuous years residence proof.",
+      "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S019_D03",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Document_Name_EN": "Land Possession Document (Form 8 / 7-12 / City Survey PR Card)",
+      "Document_Name_MR": "जागेचा पुरावा (ग्रामपंचायत नमुना ८ / ७-१२ / नगर भूमापन पत्रक)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Site availability for house",
+      "Condition_Under_Which_Required_MR": "घराच्या बांधकामासाठी जागा पुरावा",
+      "Issuing_Authority_EN": "Gram Panchayat / Talathi / City Survey",
+      "Issuing_Authority_MR": "ग्रामपंचायत / तलाठी",
+      "Document_Description_Notes": "Authorizes construction on designated land.",
+      "Source_Document": "Modi_Awas_Targets_and_Implementation_GR_2023-24.pdf",
+      "Source_Page_Reference": "p. 4"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S019_APP",
+    "Scheme_ID": "S019",
+    "Scheme_Name": "Modi Awas Gharkul Yojana",
+    "Application_Mode": "Gram Panchayat / MahaAwaas Portal",
+    "Application_Portal_Name": "MahaAwaas Portal / MDD Department",
+    "Application_Portal_URL": "https://mdd.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Beneficiary applies at Gram Panchayat or through online MahaAwaas portal under Other Backward Bahujan Welfare.\n2. Upload/submit OBC/VJNT/SBC caste certificate, 15-year domicile, income certificate, and plot document.\n3. Gram Sabha prepares priority beneficiary list; Panchayat Samiti verifies documents.\n4. District Level Committee headed by Guardian Minister / Collector issues administrative sanctions.\n5. 4 installments credited directly into bank account via DBT at Plinth, Lintel, Slab, and Completion stages.",
+    "Application_Steps_MR": "१. लाभार्थ्याने ग्रामपंचायत किंवा महाआवास पोर्टलवर इतर बहुजन कल्याण विभागांतर्गत अर्ज करावा.\n२. ओबीसी/विजाभज/विमाप्र जात दाखला, १५ वर्षे वास्तव्याचा पुरावा, उत्पन्न दाखला व जागेचा पुरावा जोडावा.\n३. ग्रामसभेत यादी तयार होऊन पंचायत समिती व जिल्हास्तरीय समितीकडे मंजुरीसाठी पाठवली जाते.\n४. मंजुरीनंतर प्लिंथ, लिंटेल, स्लॅब व काम पूर्ण झाल्यावर थेट बँक खात्यात ४ हप्त्यांमध्ये अनुदान जमा होते.",
+    "Required_Forms": "Modi Awas Application Form & Affidavit of No Other Pucca House",
+    "Application_Fee": "Free (No fee)",
+    "Application_Deadline": "Phased implementation targets across 3 years (2023-24 to 2025-26)",
+    "Renewal_Process_EN": "Not applicable (One-time grant).",
+    "Renewal_Process_MR": "लागू नाही.",
+    "Responsible_Officer_Department": "Assistant Commissioner, Other Backward Bahujan Welfare & Block Development Officer (BDO)",
+    "Source_Document": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf",
+    "Source_Page_Reference": "p. 5-6"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S019_Q01",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Question_EN": "Which communities are covered under Modi Awas Gharkul Yojana?",
+      "Question_MR": "मोदी आवास घरकुल योजनेअंतर्गत कोणत्या प्रवर्गातील नागरिकांना लाभ मिळतो?",
+      "Answer_EN": "The scheme specifically covers Other Backward Classes (OBC), Vimukta Jati & Nomadic Tribes (VJNT), and Special Backward Class (SBC) families.",
+      "Answer_MR": "सदर योजना विशेषतः इतर मागास प्रवर्ग (OBC), विमुक्त जाती व भटक्या जमाती (VJNT) आणि विशेष मागास प्रवर्ग (SBC) या घटकांसाठी लागू आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S019_Q02",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Question_EN": "What is the annual income limit for Modi Awas Gharkul Yojana?",
+      "Question_MR": "मोदी आवास योजनेसाठी वार्षिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "Annual family income must not exceed Rs. 1,20,000 for rural areas and Rs. 3,00,000 for urban / municipal corporation areas.",
+      "Answer_MR": "वार्षिक कौटुंबिक उत्पन्न ग्रामीण भागासाठी रु. १,२०,००० आणि नागरी भागासाठी रु. ३,००,००० च्या आत असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Modi_Awas_Targets_and_Implementation_GR_2023-24.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S019_Q03",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Question_EN": "Can a person who already received a house under PMAY apply for Modi Awas?",
+      "Question_MR": "ज्यांनी आधी प्रधानमंत्री आवास योजनेतून घर घेतले आहे, ते मोदी आवाससाठी अर्ज करू शकतात का?",
+      "Answer_EN": "No. Any family that has already received assistance under Pradhan Mantri Awas Yojana (PMAY), Ramai Awas, or Shabari Awas is strictly excluded.",
+      "Answer_MR": "नाही. ज्या कुटुंबाने यापूर्वी पीएमएवाय, रमाई किंवा शबरी आवास योजनेचा लाभ घेतला आहे, ते या योजनेसाठी पूर्णतः अपात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S019_Q04",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Question_EN": "What is the total house construction target under Modi Awas Gharkul Yojana?",
+      "Question_MR": "मोदी आवास योजनेअंतर्गत एकूण किती घरे बांधण्याचे उद्दिष्ट आहे?",
+      "Answer_EN": "The Maharashtra Government has sanctioned 10 Lakh pucca houses over three financial years (2023-24 to 2025-26) with an outlay of Rs. 12,000 Crores.",
+      "Answer_MR": "शासनाने ३ आर्थिक वर्षांत १० लाख पक्की घरे बांधण्याचे उद्दिष्ट ठेवले असून यासाठी रु. १२,००० कोटींचा निधी मंजूर केला आहे.",
+      "Topic_Category": "General",
+      "Source_Reference": "Modi_Awas_Targets_and_Implementation_GR_2023-24.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S019_Q05",
+      "Scheme_ID": "S019",
+      "Scheme_Name": "Modi Awas Gharkul Yojana",
+      "Question_EN": "Where should OBC and VJNT citizens submit their Modi Awas application?",
+      "Question_MR": "ओबीसी व विजाभज नागरिकांनी मोदी आवासचा अर्ज कुठे करावा?",
+      "Answer_EN": "Applications can be registered through the local Gram Panchayat / Gram Sabha in villages or submitted on the MahaAwaas online portal.",
+      "Answer_MR": "ग्रामीण भागातील नागरिक ग्रामपंचायतीत किंवा महाआवास ऑनलाइन पोर्टलवर नोंदणी करू शकतात.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Modi_Awas_Gharkul_Yojana_Official_GR.pdf (p. 5)"
+    }
+  ]
+}

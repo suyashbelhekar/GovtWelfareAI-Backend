@@ -1,0 +1,185 @@
+{
+  "scheme_id": "S012",
+  "scheme_name": {
+    "en": "Mukhyamantri Annapurna Yojana",
+    "mr": "मुख्यमंत्री अन्नपूर्णा योजना"
+  },
+  "department": {
+    "en": "Food, Civil Supplies and Consumer Protection Department, Maharashtra",
+    "mr": "अन्न, नागरी पुरवठा व ग्राहक संरक्षण विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Women and Child Welfare",
+  "brief_description": {
+    "en": "Clean cooking fuel initiative providing 3 free domestic LPG gas cylinder refills per financial year via direct DBT subsidy to eligible women beneficiaries of Majhi Ladki Bahin and Pradhan Mantri Ujjwala Yojana.",
+    "mr": "माझी लाडकी बहीण योजनेच्या पात्र महिला आणि प्रधानमंत्री उज्ज्वला योजनेतील लाभार्थी कुटुंबांना दर आर्थिक वर्षात ३ घरगुती एलपीजी गॅस सिलिंडर मोफत (डीबीटी अनुदानाद्वारे प्रतिपूर्ती) देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Women beneficiaries of Mukhyamantri Majhi Ladki Bahin Yojana and Pradhan Mantri Ujjwala Yojana (PMUY) holding active domestic LPG connections.",
+    "mr": "मुख्यमंत्री माझी लाडकी बहीण योजना व प्रधानमंत्री उज्ज्वला योजनेतील पात्र महिला ज्यांच्या नावावर गॅस कनेक्शन आहे."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mahafood.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 1-5)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S012_R01",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Condition_Type": "Eligibility_Linkage",
+      "Field_Name": "scheme_enrollment",
+      "Operator": "in",
+      "Condition_Value_EN": "Beneficiary of Majhi Ladki Bahin OR PM Ujjwala Yojana (PMUY)",
+      "Condition_Value_MR": "माझी लाडकी बहीण योजनेची लाभार्थी महिला अथवा प्रधानमंत्री उज्ज्वला योजनेतील गॅसधारक",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must be an approved woman beneficiary under Mukhyamantri Majhi Ladki Bahin Yojana, or an active connection holder under PMUY.",
+      "Rule_Description_MR": "महिला ही माझी लाडकी बहीण योजनेची पात्र लाभार्थी असावी अथवा उज्ज्वला गॅसधारक असावी.",
+      "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S012_R02",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Condition_Type": "Gas_Connection",
+      "Field_Name": "lpg_connection_status",
+      "Operator": "==",
+      "Condition_Value_EN": "Active Domestic LPG Connection in Beneficiary's Name",
+      "Condition_Value_MR": "स्वतःच्या नावावर सक्रिय घरगुती गॅस जोडणी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Must possess an active domestic LPG gas connection registered with an authorized Oil Marketing Company (IOCL, BPCL, HPCL).",
+      "Rule_Description_MR": "शासकीय तेल कंपनीकडे (IOCL, BPCL, HPCL) स्वतःच्या नावावर चालू घरगुती गॅस कनेक्शन असणे आवश्यक आहे.",
+      "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S012_B01",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Benefit_Type": "DBT Subsidy Reimbursement",
+      "Benefit_Description_EN": "Reimbursement of cost for 3 domestic LPG 14.2 kg gas cylinder refills per financial year directly credited to the beneficiary's bank account via DBT.",
+      "Benefit_Description_MR": "दर आर्थिक वर्षात ३ घरगुती १४.२ किलो एलपीजी सिलिंडर रिफिलची संपूर्ण रक्कम थेट डीबीटीद्वारे खात्यात परत (मोफत सिलिंडर).",
+      "Amount_Value": "Cost of 3 LPG Refills (Approx Rs. 800 - 850 per refill)",
+      "Currency": "INR",
+      "Frequency": "3 Refills per Financial Year",
+      "Duration": "Annual benefit",
+      "Conditions_EN": "Beneficiary books and pays for cylinder; state subsidy portion is reimbursed via DBT within 48 to 72 hours.",
+      "Conditions_MR": "लाभार्थ्याने सिलिंडर बुक करून बिल भरल्यानंतर अनुदानाची रक्कम थेट बँक खात्यात जमा होते.",
+      "Maximum_Limit": "3 Free Refills per Year",
+      "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S012_D01",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Document_Name_EN": "Domestic LPG Consumer Number & Gas Passbook",
+      "Document_Name_MR": "घरगुती गॅस ग्राहक क्रमांक व पासबुक प्रत",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of active connection with IOCL/BPCL/HPCL",
+      "Condition_Under_Which_Required_MR": "सक्रिय गॅस जोडणीचा पुरावा",
+      "Issuing_Authority_EN": "Authorized LPG Gas Distributor (Indane / Bharatgas / HP Gas)",
+      "Issuing_Authority_MR": "गॅस एजन्सी वितरक",
+      "Document_Description_Notes": "LPG SV (Subscription Voucher) or customer connection passbook.",
+      "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S012_D02",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Document_Name_EN": "Ration Card (AAY / PHH / Orange / White with Ujjwala)",
+      "Document_Name_MR": "रेशन कार्ड (अंत्योदय / प्राधान्य कुटुंब / केशरी)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of household category",
+      "Condition_Under_Which_Required_MR": "कुटुंब वर्गवारी पुरावा",
+      "Issuing_Authority_EN": "District Supply Officer / Tahsildar (Food & Supplies)",
+      "Issuing_Authority_MR": "जिल्हा पुरवठा अधिकारी",
+      "Document_Description_Notes": "Valid ration card matching beneficiary name.",
+      "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 4"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S012_APP",
+    "Scheme_ID": "S012",
+    "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+    "Application_Mode": "Automatic Convergence / LPG Agency",
+    "Application_Portal_Name": "Food, Civil Supplies Portal & OMC Integration",
+    "Application_Portal_URL": "https://mahafood.gov.in",
+    "Application_Steps_EN": "1. Scheme is implemented via automated electronic linkage between Ladki Bahin database, PMUY database, and Oil Marketing Companies (IOCL, BPCL, HPCL).\n2. Eligible woman consumer books a domestic LPG 14.2 kg refill through standard distributor channels (call, SMS, WhatsApp, app).\n3. Beneficiary pays the delivery person / distributor the standard cylinder price upon delivery.\n4. Delivery confirmation is reported by distributor into the OMC central system.\n5. State subsidy equal to the cylinder refill amount is transferred directly into the woman's bank account via DBT within 48 to 72 hours (up to 3 refills per year).",
+    "Application_Steps_MR": "१. माझी लाडकी बहीण व उज्ज्वला योजनेच्या डेटाबेसच्या आधारे लाभार्थ्यांची स्वयंचलित निवड होते.\n२. पात्र महिलेने तिच्या गॅस एजन्सीकडे नेहमीप्रमाणे सिलिंडर बुक करावा.\n३. सिलिंडर डिलिव्हरीच्या वेळी नियमित रक्कम द्यावी.\n४. गॅस एजन्सीकडून डिलिव्हरीची नोंद प्रणालीवर होताच ४८ ते ७२ तासांच्या आत सिलिंडर रिफिलची संपूर्ण रक्कम थेट बँक खात्यात जमा (डीबीटी) केली जाते.\n५. वर्षभरात असे जास्तीत जास्त ३ सिलिंडर मोफत मिळतात.",
+    "Required_Forms": "No separate application form; automatic electronic entitlement mapping",
+    "Application_Fee": "Free (No registration fee)",
+    "Application_Deadline": "Available throughout the financial year (April 1 to March 31)",
+    "Renewal_Process_EN": "Refreshed annually on April 1 for 3 refills in each financial year.",
+    "Renewal_Process_MR": "प्रत्येक आर्थिक वर्षात १ एप्रिलला ३ सिलिंडरचा कोटा आपोआप नूतनीकृत होतो.",
+    "Responsible_Officer_Department": "Secretary, Food, Civil Supplies & Consumer Protection Department & Oil Marketing Companies",
+    "Source_Document": "Food_Civil_Supplies_Department_Official_Portal.pdf",
+    "Source_Page_Reference": "p. 3-4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S012_Q01",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Question_EN": "How many free LPG cylinder refills are provided under Mukhyamantri Annapurna Yojana?",
+      "Question_MR": "मुख्यमंत्री अन्नपूर्णा योजनेअंतर्गत वर्षाला किती मोफत गॅस सिलिंडर मिळतात?",
+      "Answer_EN": "Eligible households receive 3 free domestic LPG 14.2 kg gas cylinder refills per financial year (April to March) via direct DBT subsidy reimbursement.",
+      "Answer_MR": "पात्र कुटुंबांना प्रत्येक आर्थिक वर्षात (१ एप्रिल ते ३१ मार्च) ३ घरगुती एलपीजी सिलिंडर मोफत (डीबीटी अनुदानाद्वारे प्रतिपूर्ती) मिळतात.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S012_Q02",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Question_EN": "Who is eligible for free LPG cylinders under Annapurna Yojana?",
+      "Question_MR": "अन्नपूर्णा योजनेचा मोफत सिलिंडर मिळवण्यासाठी कोण पात्र आहे?",
+      "Answer_EN": "Eligible women beneficiaries of Mukhyamantri Majhi Ladki Bahin Yojana and female domestic LPG connection holders under Pradhan Mantri Ujjwala Yojana (PMUY) residing in Maharashtra.",
+      "Answer_MR": "मुख्यमंत्री माझी लाडकी बहीण योजनेच्या पात्र महिला आणि प्रधानमंत्री उज्ज्वला योजनेतील गॅस जोडणीधारक महिला या योजनेसाठी पात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S012_Q03",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Question_EN": "How is the free cylinder subsidy delivered to the beneficiary?",
+      "Question_MR": "मोफत सिलिंडरचे अनुदान लाभार्थ्याला कसे मिळते?",
+      "Answer_EN": "The beneficiary books and pays for the cylinder normally; upon delivery confirmation by the distributor, the full subsidy amount is deposited directly into her bank account via DBT within 48 to 72 hours.",
+      "Answer_MR": "लाभार्थ्याने गॅस नेहमीप्रमाणे बुक करून डिलिव्हरीच्या वेळी पैसे द्यायचे असतात; त्यानंतर ४८ ते ७२ तासांत संपूर्ण अनुदानाची रक्कम थेट बँक खात्यात जमा होते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 4)"
+    },
+    {
+      "FAQ_ID": "S012_Q04",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Question_EN": "Can all three free cylinders be booked in the same month?",
+      "Question_MR": "तिन्ही मोफत सिलिंडर एकाच महिन्यात घेता येतात का?",
+      "Answer_EN": "No, bookings must follow the standard Oil Marketing Company interval rules (typically a minimum gap of 21 days between refills).",
+      "Answer_MR": "नाही. तेल कंपन्यांच्या नियमानुसार दोन सिलिंडरच्या बुकिंगमध्ये किमान २१ दिवसांचे अंतर असणे आवश्यक आहे.",
+      "Topic_Category": "General",
+      "Source_Reference": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S012_Q05",
+      "Scheme_ID": "S012",
+      "Scheme_Name": "Mukhyamantri Annapurna Yojana",
+      "Question_EN": "Is a commercial 19 kg LPG cylinder eligible for Annapurna Yojana subsidy?",
+      "Question_MR": "व्यावसायिक १९ किलो सिलिंडरसाठी हे अनुदान मिळते का?",
+      "Answer_EN": "No. The subsidy is strictly applicable only to domestic 14.2 kg LPG cylinders for household cooking fuel.",
+      "Answer_MR": "नाही. हे अनुदान केवळ घरगुती १४.२ किलो एलपीजी सिलिंडरसाठीच लागू आहे; व्यावसायिक सिलिंडर अपात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Food_Civil_Supplies_Department_Official_Portal.pdf (p. 2)"
+    }
+  ]
+}

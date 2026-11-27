@@ -1,0 +1,263 @@
+{
+  "scheme_id": "S009",
+  "scheme_name": {
+    "en": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "mr": "मुख्यमंत्री माझी लाडकी बहीण योजना"
+  },
+  "department": {
+    "en": "Women and Child Development Department, Maharashtra",
+    "mr": "महिला व बालविकास विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Women and Child Welfare",
+  "brief_description": {
+    "en": "Flagship direct income support scheme providing Rs. 1,500 per month (Rs. 18,000 annually) directly to eligible women aged 21 to 65 years in Maharashtra to foster health, nutrition, and financial independence.",
+    "mr": "महाराष्ट्रातील २१ ते ६५ वर्षे वयोगटातील पात्र महिलांना आर्थिक स्वावलंबन, आरोग्य व पोषणासाठी दरमहा रु. १,५०० (वार्षिक रु. १८,०००) थेट बँक खात्यात देणारी महाराष्ट्र शासनाची महत्त्वाकांक्षी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Resident women of Maharashtra aged 21 to 65 years with annual family income up to Rs. 2,50,000 (married, widowed, divorced, deserted, or destitute).",
+    "mr": "२१ ते ६५ वयोगटातील विवाहित, विधवा, घटस्फोटित, परित्यक्ता व निराधार महिला ज्यांचे वार्षिक कौटुंबिक उत्पन्न रु. २.५० लाखांच्या आत आहे."
+  },
+  "status": "Active",
+  "official_portal_url": "https://ladakibahin.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf (p. 1); WCD_Department_Schemes_Directory.pdf (p. 2-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S009_R01",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Condition_Type": "Gender",
+      "Field_Name": "gender",
+      "Operator": "==",
+      "Condition_Value_EN": "Female Only",
+      "Condition_Value_MR": "केवळ महिलांसाठी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must be a female resident of Maharashtra.",
+      "Rule_Description_MR": "अर्जदार महिला असणे आवश्यक आहे.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Rule_ID": "S009_R02",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Condition_Type": "Age",
+      "Field_Name": "age",
+      "Operator": "between",
+      "Condition_Value_EN": "21 to 65 years",
+      "Condition_Value_MR": "२१ ते ६५ वर्षे पूर्ण",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Woman applicant must have completed 21 years and must not have exceeded 65 years of age.",
+      "Rule_Description_MR": "महिला अर्जदाराचे वय २१ ते ६५ वर्षांच्या दरम्यान असणे आवश्यक आहे.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Rule_ID": "S009_R03",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Condition_Type": "Residency",
+      "Field_Name": "domicile_proof",
+      "Operator": "==",
+      "Condition_Value_EN": "Maharashtra Domicile or 15-Year Residence Proof",
+      "Condition_Value_MR": "अधिवास प्रमाणपत्र किंवा १५ वर्षे जुना पुरावा (रेशन कार्ड/मतदान ओळखपत्र)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must possess Maharashtra Domicile Certificate OR 15-year-old Ration Card / Voter ID / School Leaving Certificate.",
+      "Rule_Description_MR": "महिला महाराष्ट्राची अधिवासी असावी अथवा तिच्याकडे १५ वर्षे वास्तव्याचा पुरावा असणे आवश्यक आहे.",
+      "Source_Document": "WCD_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S009_R04",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 2,50,000 per annum",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. २,५०,००० पर्यंत (पिवळे/केशरी रेशन कार्डधारकांना उत्पन्नाच्या दाखल्याची गरज नाही)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income must not exceed Rs. 2,50,000. Yellow/Orange ration card holders are exempted from submitting a separate income certificate.",
+      "Rule_Description_MR": "वार्षिक कौटुंबिक उत्पन्न रु. २.५० लाखांच्या आत असावे. पिवळे अथवा केशरी रेशन कार्ड असल्यास स्वतंत्र उत्पन्नाचा दाखला लागत नाही.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Rule_ID": "S009_R05",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Condition_Type": "Exclusion",
+      "Field_Name": "vehicle_and_tax_exclusion",
+      "Operator": "==",
+      "Condition_Value_EN": "No Income Tax Payee or Four-Wheeler (Tractor exempted)",
+      "Condition_Value_MR": "कुटुंबात कोणी आयकरदाता नसावा व ट्रॅक्टर वगळता चारचाकी वाहन नसावे",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "Yes",
+      "Rule_Description_EN": "Families having an income tax payer, regular government/PSU employee, or owning a four-wheeler (except tractor) are strictly excluded.",
+      "Rule_Description_MR": "कुटुंबात आयकर भरणारा सदस्य, नियमित शासकीय कर्मचारी किंवा चारचाकी वाहन (ट्रॅक्टर वगळून) असल्यास ती महिला अपात्र ठरते.",
+      "Source_Document": "WCD_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S009_B01",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Benefit_Type": "Direct Benefit Transfer",
+      "Benefit_Description_EN": "Monthly financial assistance of Rs. 1,500 credited directly into the Aadhaar-linked bank account of the woman beneficiary (Rs. 18,000 per annum).",
+      "Benefit_Description_MR": "महिला लाभार्थ्याच्या आधार संलग्न बँक खात्यात दरमहा रु. १,५०० थेट जमा (वार्षिक रु. १८,००० चे आर्थिक सहाय्य).",
+      "Amount_Value": "1500",
+      "Currency": "INR",
+      "Frequency": "Monthly",
+      "Duration": "Continuous monthly assistance until age 65",
+      "Conditions_EN": "Active Aadhaar seeded DBT bank account; compliance with scheme parameters.",
+      "Conditions_MR": "आधार संलग्न सक्रिय बँक खाते; योजनेच्या अटींचे पालन.",
+      "Maximum_Limit": "Rs. 18,000 per year",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S009_D01",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Document_Name_EN": "Aadhaar Card of the Woman Applicant",
+      "Document_Name_MR": "महिला अर्जदाराचे आधार कार्ड",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Identity and DBT authentication",
+      "Condition_Under_Which_Required_MR": "ओळख व थेट लाभ हस्तांतरणासाठी",
+      "Issuing_Authority_EN": "UIDAI",
+      "Issuing_Authority_MR": "युआयडीएआय",
+      "Document_Description_Notes": "Aadhaar must be linked to bank account.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Doc_Checklist_ID": "S009_D02",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Document_Name_EN": "Maharashtra Domicile Certificate / 15-Year Residence Proof",
+      "Document_Name_MR": "अधिवास प्रमाणपत्र किंवा १५ वर्षे वास्तव्याचा पुरावा",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of residence",
+      "Condition_Under_Which_Required_MR": "महाराष्ट्र रहिवासी पुरावा",
+      "Issuing_Authority_EN": "Revenue Dept / School Headmaster / Election Commission",
+      "Issuing_Authority_MR": "तहसीलदार / शाळा / निवडणूक आयोग",
+      "Document_Description_Notes": "Domicile certificate OR 15-year Ration card / Voter ID / School Leaving Certificate.",
+      "Source_Document": "WCD_Department_Schemes_Directory.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Doc_Checklist_ID": "S009_D03",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Document_Name_EN": "Yellow or Orange Ration Card (or Income Certificate <= 2.5L)",
+      "Document_Name_MR": "पिवळे अथवा केशरी रेशन कार्ड (किंवा रु. २.५ लाखांपर्यंत उत्पन्न दाखला)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Economic eligibility verification",
+      "Condition_Under_Which_Required_MR": "आर्थिक पात्रतेसाठी",
+      "Issuing_Authority_EN": "Food and Civil Supplies Department / Tahsildar",
+      "Issuing_Authority_MR": "अन्न व नागरी पुरवठा विभाग / तहसीलदार",
+      "Document_Description_Notes": "Yellow or Orange ration card waives income certificate requirement.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Doc_Checklist_ID": "S009_D04",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Document_Name_EN": "Applicant Self-Declaration (Hamipatra)",
+      "Document_Name_MR": "स्वयंघोषणा हमीपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Undertaking of scheme eligibility criteria",
+      "Condition_Under_Which_Required_MR": "अटी व शर्ती मान्य असल्याचे हमीपत्र",
+      "Issuing_Authority_EN": "Self-Declaration",
+      "Issuing_Authority_MR": "अर्जदार महिला",
+      "Document_Description_Notes": "Affirming no family income tax payee, no 4-wheeler, income <= 2.5 Lakh.",
+      "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S009_APP",
+    "Scheme_ID": "S009",
+    "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+    "Application_Mode": "Online / Anganwadi Assisted",
+    "Application_Portal_Name": "Nari Shakti Doot App / Ladki Bahin Portal",
+    "Application_Portal_URL": "https://ladakibahin.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Access the official portal or Nari Shakti Doot App.\n2. Enter mobile number, generate OTP, and verify Aadhaar.\n3. Fill in applicant's personal details, marital status, and bank account information.\n4. Upload Aadhaar card, residence proof / ration card, and self-declaration form.\n5. Submit application; verification performed by Anganwadi Sevika / Ward Committee.\n6. Approved applicants receive Rs. 1,500/month directly via Aadhaar DBT.",
+    "Application_Steps_MR": "१. अधिकृत पोर्टल ladakibahin.maharashtra.gov.in किंवा नारी शक्ती दूत ॲप उघडा.\n२. मोबाईल नंबर टाकून ओटीपी मिळवा व आधार पडताळणी करा.\n३. वैयक्तिक माहिती, वैवाहिक स्थिती व बँक खात्याचा तपशील भरा.\n४. आधार कार्ड, रेशन कार्ड/अधिवास दाखला व हमीपत्र अपलोड करा.\n५. अर्ज सबमिट करा; अंगणवाडी सेविका व समितीकडून पडताळणी केली जाते.\n६. मंजुरीनंतर दरमहा रु. १,५०० थेट आधार संलग्न बँक खात्यात जमा होतात.",
+    "Required_Forms": "Online Application Form & Prescribed Hamipatra (Self-Declaration)",
+    "Application_Fee": "Completely Free (Zero fee at Anganwadi / Setu Kendra)",
+    "Application_Deadline": "Continuous enrollment window",
+    "Renewal_Process_EN": "Annual verification of life certificate and income criteria through systemic data sharing.",
+    "Renewal_Process_MR": "प्रणालीद्वारे वार्षिक पडताळणी; सतत लाभ चालू राहतो.",
+    "Responsible_Officer_Department": "Commissioner, Women and Child Development, Maharashtra & District WCD Officer",
+    "Source_Document": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf",
+    "Source_Page_Reference": "p. 1"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S009_Q01",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Question_EN": "What is the monthly financial assistance under Mukhyamantri Majhi Ladki Bahin Yojana?",
+      "Question_MR": "मुख्यमंत्री माझी लाडकी बहीण योजनेअंतर्गत दरमहा किती रक्कम दिली जाते?",
+      "Answer_EN": "Eligible women receive Rs. 1,500 per month deposited directly into their Aadhaar-linked active bank account (Rs. 18,000 per annum).",
+      "Answer_MR": "पात्र महिलांना दरमहा रु. १,५०० (वार्षिक रु. १८,०००) थेट त्यांच्या आधार संलग्न बँक खात्यात जमा केले जातात.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf (p. 1)"
+    },
+    {
+      "FAQ_ID": "S009_Q02",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Question_EN": "What is the age requirement for women applying for this scheme?",
+      "Question_MR": "या योजनेसाठी वयोमर्यादा काय आहे?",
+      "Answer_EN": "The woman applicant must be between 21 and 65 years of age.",
+      "Answer_MR": "महिला अर्जदाराचे वय २१ वर्षे पूर्ण आणि ६५ वर्षांच्या आत असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf (p. 1)"
+    },
+    {
+      "FAQ_ID": "S009_Q03",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Question_EN": "Is a separate income certificate required for Yellow or Orange ration card holders?",
+      "Question_MR": "पिवळे किंवा केशरी रेशन कार्ड असणाऱ्यांना उत्पन्नाचा दाखला लागतो का?",
+      "Answer_EN": "No. Families possessing a Yellow or Orange Ration Card are exempted from providing a separate income certificate; the ration card itself serves as proof of economic eligibility.",
+      "Answer_MR": "नाही. ज्या कुटुंबांकडे पिवळे अथवा केशरी रेशन कार्ड आहे, त्यांना स्वतंत्र उत्पन्नाचा दाखला सादर करण्याची आवश्यकता नाही; रेशन कार्ड पुरेसे मानले जाते.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "WCD_Department_Majhi_Ladki_Bahin_Scheme_Page.pdf (p. 1)"
+    },
+    {
+      "FAQ_ID": "S009_Q04",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Question_EN": "What if an applicant does not have a formal Domicile Certificate?",
+      "Question_MR": "महिला अर्जदाराकडे अधिवास (डोमिसाईल) दाखला नसल्यास काय करावे?",
+      "Answer_EN": "If a domicile certificate is unavailable, a 15-year-old Ration Card, Voter ID Card, School Leaving Certificate, or Birth Certificate showing 15 years residence in Maharashtra is accepted.",
+      "Answer_MR": "डोमिसाईल दाखला नसल्यास १५ वर्षांपूर्वीचे रेशन कार्ड, मतदार ओळखपत्र, शाळा सोडल्याचा दाखला किंवा जन्म दाखला ग्राह्य धरला जातो.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "WCD_Department_Schemes_Directory.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S009_Q05",
+      "Scheme_ID": "S009",
+      "Scheme_Name": "Mukhyamantri Majhi Ladki Bahin Yojana",
+      "Question_EN": "Can a woman whose family owns a four-wheeler apply for this scheme?",
+      "Question_MR": "कुटुंबात चारचाकी वाहन असल्यास महिला पात्र ठरेल का?",
+      "Answer_EN": "No. Families owning a four-wheeler (such as car, jeep, van) are excluded, with the sole exception of agricultural tractors.",
+      "Answer_MR": "नाही. ज्या कुटुंबात ट्रॅक्टर वगळता इतर चारचाकी वाहन (कार, जीप इ.) आहे, त्या कुटुंबातील महिला या योजनेसाठी अपात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Schemes_Directory.pdf (p. 3)"
+    }
+  ]
+}

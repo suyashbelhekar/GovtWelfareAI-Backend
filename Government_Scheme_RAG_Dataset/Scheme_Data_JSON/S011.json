@@ -1,0 +1,185 @@
+{
+  "scheme_id": "S011",
+  "scheme_name": {
+    "en": "Shubhmangal Samuhik Vivah Yojana",
+    "mr": "शुभमंगल सामूहिक विवाह योजना"
+  },
+  "department": {
+    "en": "Women and Child Development Department, Maharashtra",
+    "mr": "महिला व बालविकास विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Women and Child Welfare",
+  "brief_description": {
+    "en": "Financial assistance scheme to curb extravagant wedding expenditures for poor farmers and distressed families by granting Rs. 20,000 directly to the bride in collective mass wedding ceremonies.",
+    "mr": "गरीब शेतकरी, शेतमजूर व दुर्बल घटकांतील कुटुंबांवर होणारा विवाहाचा अनावश्यक खर्च टाळण्यासाठी सामूहिक विवाह सोहळ्यात लग्न करणाऱ्या वधूला रु. २०,००० चे अनुदान आणि आयोजक संस्थेला प्रोत्साहन अनुदान देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Brides from economically weaker families, small farmers, farm labourers marrying in registered collective mass marriage events.",
+    "mr": "नोंदणीकृत सामूहिक विवाह सोहळ्यात विवाहबद्ध होणाऱ्या आर्थिकदृष्ट्या दुर्बल घटकातील वधू."
+  },
+  "status": "Active",
+  "official_portal_url": "https://womenchild.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "WCD_Department_Public_Welfare_Schemes.pdf (p. 2-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S011_R01",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Condition_Type": "Age",
+      "Field_Name": "marriage_age",
+      "Operator": ">=",
+      "Condition_Value_EN": "Bride >= 18 years, Groom >= 21 years",
+      "Condition_Value_MR": "वधूचे वय किमान १८ वर्षे व वराचे वय किमान २१ वर्षे",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "The bride must have completed 18 years and the bridegroom must have completed 21 years of age at the time of marriage.",
+      "Rule_Description_MR": "विवाहाच्या वेळी वधूचे वय किमान १८ वर्षे आणि वराचे वय किमान २१ वर्षे पूर्ण असणे कायदेशीररीत्या अनिवार्य आहे.",
+      "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S011_R02",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Condition_Type": "Event_Type",
+      "Field_Name": "mass_wedding_event",
+      "Operator": "==",
+      "Condition_Value_EN": "Solemnized in Registered Mass Marriage Ceremony (Min 5 couples)",
+      "Condition_Value_MR": "नोंदणीकृत सामूहिक विवाह सोहळ्यात विवाह (किमान ५ जोडपे)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Marriage must be solemnized in a recognized mass marriage ceremony organized by registered voluntary organizations or social institutions.",
+      "Rule_Description_MR": "विवाह नोंदणीकृत स्वयंसेवी संस्थेने आयोजित केलेल्या सामूहिक विवाह सोहळ्यात झालेला असणे आवश्यक आहे.",
+      "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S011_B01",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Benefit_Type": "Cash Grant",
+      "Benefit_Description_EN": "Financial assistance of Rs. 20,000 provided to the bride for bridal ornaments, utensils, and starting marital household.",
+      "Benefit_Description_MR": "सामूहिक विवाहातील वधूला मंगळसूत्र, संसारोपयोगी भांडी व खर्चासाठी रु. २०,००० चे अनुदान.",
+      "Amount_Value": "20000",
+      "Currency": "INR",
+      "Frequency": "One-time",
+      "Duration": "Upon marriage solemnization",
+      "Conditions_EN": "Solemnized in authorized mass wedding; marriage registered.",
+      "Conditions_MR": "मान्यताप्राप्त सामूहिक विवाह सोहळ्यात विवाह व अधिकृत विवाह नोंदणी बंधनकारक.",
+      "Maximum_Limit": "Rs. 20,000",
+      "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S011_D01",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Document_Name_EN": "Age Proof of Bride and Groom (Birth Certificate / School Leaving)",
+      "Document_Name_MR": "वधू व वराचा वयाचा पुरावा (जन्म दाखला / शाळा सोडल्याचा दाखला)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Verifying legal marriageable age (18/21)",
+      "Condition_Under_Which_Required_MR": "विहित कायदेशीर वयाची खात्री",
+      "Issuing_Authority_EN": "School / Municipal Corporation",
+      "Issuing_Authority_MR": "शाळा / नगरपालिका",
+      "Document_Description_Notes": "Age proof proving bride >= 18 and groom >= 21.",
+      "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S011_D02",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Document_Name_EN": "Marriage Certificate & Mass Marriage Organization Certificate",
+      "Document_Name_MR": "विवाह नोंदणी दाखला व सामूहिक विवाह आयोजक प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of solemnization in mass ceremony",
+      "Condition_Under_Which_Required_MR": "सामूहिक सोहळ्यात विवाह संपन्न झाल्याचा पुरावा",
+      "Issuing_Authority_EN": "Marriage Registrar & Organizing Voluntary Institution",
+      "Issuing_Authority_MR": "विवाह निबंधक व नोंदणीकृत संस्था",
+      "Document_Description_Notes": "Certificate signed by organizers and marriage registrar.",
+      "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S011_APP",
+    "Scheme_ID": "S011",
+    "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+    "Application_Mode": "Offline (Through Mass Marriage Organizer)",
+    "Application_Portal_Name": "District Women & Child Development Office",
+    "Application_Portal_URL": "https://womenchild.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Bride and groom register with a registered voluntary organization hosting an authorized mass marriage ceremony.\n2. Submit age proof, residence proof, and BPL/income proof prior to the event.\n3. Marriage is solemnized in the presence of government observers/authorities.\n4. Organizing institution registers the marriage and submits consolidated documentation to District WCD Officer.\n5. Grant of Rs. 20,000 disbursed directly into bride's bank account.",
+    "Application_Steps_MR": "१. सामूहिक विवाह आयोजित करणाऱ्या नोंदणीकृत संस्थेकडे वधू-वरांनी लग्नापूर्वी नाव नोंदणी करावी.\n२. वयाचा पुरावा, रहिवासी दाखला व उत्पन्न/दारिद्र्यरेषेखालील पुरावा जमा करावा.\n३. सामूहिक विवाह सोहळ्यात विवाह संपन्न झाल्यानंतर विवाह निबंधकाकडून विवाह नोंदणी दाखला घेतला जातो.\n४. आयोजक संस्थेकडून प्रस्ताव जिल्हा महिला व बालविकास अधिकाऱ्यांकडे सादर केला जातो व वधूच्या खात्यात रु. २०,००० जमा होतात.",
+    "Required_Forms": "Prescribed Shubhmangal Samuhik Vivah Application Form",
+    "Application_Fee": "Free (No fee charged by government)",
+    "Application_Deadline": "Submitted at least 15 days before the scheduled mass marriage ceremony",
+    "Renewal_Process_EN": "Not applicable (One-time wedding incentive).",
+    "Renewal_Process_MR": "लागू नाही (एकवेळ अनुदान).",
+    "Responsible_Officer_Department": "District Women and Child Development Officer (DWCDO)",
+    "Source_Document": "WCD_Department_Public_Welfare_Schemes.pdf",
+    "Source_Page_Reference": "p. 3"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S011_Q01",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Question_EN": "How much grant is given to the bride in Shubhmangal Samuhik Vivah Yojana?",
+      "Question_MR": "शुभमंगल सामूहिक विवाह योजनेत वधूला किती अनुदान मिळते?",
+      "Answer_EN": "A financial grant of Rs. 20,000 is paid directly into the bride's bank account for bridal necessities and household setup.",
+      "Answer_MR": "सामूहिक विवाहातील वधूच्या बँक खात्यात संसारोपयोगी साहित्य व मंगळसूत्रासाठी रु. २०,००० चे अनुदान जमा केले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Public_Welfare_Schemes.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S011_Q02",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Question_EN": "Is this grant available for individual weddings solemnized at home or private banquet halls?",
+      "Question_MR": "घरी किंवा खासगी हॉलमध्ये केलेल्या वैयक्तिक विवाहासाठी हे अनुदान मिळते का?",
+      "Answer_EN": "No. The marriage must be solemnized exclusively in an authorized collective mass marriage ceremony organized by registered voluntary organizations.",
+      "Answer_MR": "नाही. केवळ नोंदणीकृत स्वयंसेवी संस्थांनी आयोजित केलेल्या सामूहिक विवाह सोहळ्यात विवाहबद्ध झालेल्या जोडप्यांनाच हा लाभ मिळतो.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Public_Welfare_Schemes.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S011_Q03",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Question_EN": "What is the minimum number of couples required for a recognized mass marriage event?",
+      "Question_MR": "सामूहिक विवाह सोहळ्यासाठी किमान किती जोडप्यांची उपस्थिती आवश्यक आहे?",
+      "Answer_EN": "The registered voluntary organization must have a minimum of 5 couples participating in the collective ceremony to qualify for government scheme recognition and incentives.",
+      "Answer_MR": "नोंदणीकृत संस्थेने आयोजित केलेल्या सोहळ्यात किमान ५ जोडप्यांचा विवाह होणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Public_Welfare_Schemes.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S011_Q04",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Question_EN": "What is the age requirement for bride and bridegroom?",
+      "Question_MR": "वधू व वराचे वय किती असावे लागते?",
+      "Answer_EN": "The bride must have completed 18 years and the bridegroom must have completed 21 years of age on the date of marriage.",
+      "Answer_MR": "विवाहाच्या दिवशी वधूचे वय किमान १८ वर्षे आणि वराचे वय किमान २१ वर्षे पूर्ण असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Public_Welfare_Schemes.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S011_Q05",
+      "Scheme_ID": "S011",
+      "Scheme_Name": "Shubhmangal Samuhik Vivah Yojana",
+      "Question_EN": "Do the organizing NGOs also receive any financial incentive?",
+      "Question_MR": "सामूहिक विवाह आयोजित करणाऱ्या स्वयंसेवी संस्थेला प्रोत्साहन अनुदान मिळते का?",
+      "Answer_EN": "Yes, recognized organizing NGOs receive an administrative grant of up to Rs. 4,000 per couple to meet organizational and ceremony expenses.",
+      "Answer_MR": "होय, सोहळा आयोजित करणाऱ्या नोंदणीकृत संस्थेला सोहळ्याच्या खर्चासाठी प्रति जोडपे रु. ४,००० पर्यंत अनुदान दिले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Public_Welfare_Schemes.pdf (p. 3)"
+    }
+  ]
+}

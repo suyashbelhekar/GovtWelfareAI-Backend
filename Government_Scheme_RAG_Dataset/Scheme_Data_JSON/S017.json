@@ -1,0 +1,249 @@
+{
+  "scheme_id": "S017",
+  "scheme_name": {
+    "en": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+    "mr": "रमाई आवास घरकुल योजना (ग्रामीण व नागरी)"
+  },
+  "department": {
+    "en": "Social Justice and Special Assistance Department, Maharashtra",
+    "mr": "सामाजिक न्याय व विशेष सहाय्य विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Housing and Social Welfare",
+  "brief_description": {
+    "en": "Flagship social housing scheme providing financial subsidies to houseless Scheduled Caste (SC) and Neo-Buddhist families in rural and urban areas to construct a minimum 269 sq. ft. pucca dwelling unit.",
+    "mr": "महाराष्ट्रातील बेघर अथवा कच्च्या घरात राहणाऱ्या अनुसूचित जाती व नवबौद्ध प्रवर्गातील कुटुंबांना ग्रामीण भागात रु. १.२० लाख व नागरी भागात रु. २.५० लाखांचे घरकुल अनुदान देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Houseless or kutcha-house dwelling Scheduled Caste (SC) and Nav-Bauddha families residing in Maharashtra for at least 15 years.",
+    "mr": "किमान १५ वर्षे महाराष्ट्रात वास्तव्य असणारे, बेघर अथवा कच्च्या घरात राहणारे अनुसूचित जाती व नवबौद्ध कुटुंबे."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mahaawaas.org",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf (p. 1-4); Ramai_Awas_Official_Government_Resolution_13-02-2019.pdf (p. 1-3); SJSA_Ramai_Awas_Scheme_Specification.pdf (p. 1-4)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S017_R01",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "in",
+      "Condition_Value_EN": "Scheduled Caste (SC) / Neo-Buddhist (Nav-Bauddha)",
+      "Condition_Value_MR": "अनुसूचित जाती (SC) किंवा नवबौद्ध",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must belong to Scheduled Caste (SC) or Neo-Buddhist community.",
+      "Rule_Description_MR": "लाभार्थी अनुसूचित जाती अथवा नवबौद्ध प्रवर्गातील असणे आवश्यक आहे.",
+      "Source_Document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S017_R02",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Condition_Type": "Housing_Status",
+      "Field_Name": "housing_condition",
+      "Operator": "==",
+      "Condition_Value_EN": "Houseless or Living in Kutcha House / Hut",
+      "Condition_Value_MR": "बेघर अथवा कच्च्या घरात/झोपडीत राहणारे",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Family must be houseless, or residing in a kutcha, mud, grass/thatch hut, and must not own any pucca house anywhere in India.",
+      "Rule_Description_MR": "लाभार्थी बेघर असावा किंवा कच्च्या घरात राहत असावा; स्वतःचे किंवा कुटुंबातील कोणाचेही पक्के घर नसावे.",
+      "Source_Document": "Ramai_Awas_Official_Government_Resolution_13-02-2019.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S017_R03",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rural: <= Rs. 1,00,000; Urban: <= Rs. 3,00,000",
+      "Condition_Value_MR": "ग्रामीण: रु. १,००,००० पर्यंत; नागरी: रु. ३,००,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income must not exceed Rs. 1,00,000 in rural areas and Rs. 3,00,000 in urban/municipal corporation areas.",
+      "Rule_Description_MR": "कौटुंबिक उत्पन्न ग्रामीण भागासाठी रु. १ लाखांच्या आत व नागरी भागासाठी रु. ३ लाखांच्या आत असणे आवश्यक आहे.",
+      "Source_Document": "SJSA_Ramai_Awas_Scheme_Specification.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S017_R04",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Condition_Type": "Land_Ownership",
+      "Field_Name": "residential_land_possession",
+      "Operator": "==",
+      "Condition_Value_EN": "Own Plot or Authorized House Site Available",
+      "Condition_Value_MR": "स्वतःची जागा किंवा ग्रामपंचायत/शासनाने दिलेला निवासी भूखंड उपलब्ध असणे",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must possess self-owned residential plot, gram panchayat gaothan plot, or government-allotted patta for construction.",
+      "Rule_Description_MR": "घरकुल बांधकामासाठी स्वतःची मालकीची अथवा कायदेशीररीत्या उपलब्ध झालेली जागा असणे आवश्यक आहे.",
+      "Source_Document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S017_B01",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Benefit_Type": "Housing Grant Subsidy",
+      "Benefit_Description_EN": "Financial grant for rural house construction: Rs. 1,20,000 (normal rural) to Rs. 1,30,000 (hilly/naxal areas) + MGNREGA 90-95 days wage (~Rs. 24,000) + Swachh Bharat toilet grant (Rs. 12,000) = Total ~Rs. 1,56,000.",
+      "Benefit_Description_MR": "ग्रामीण घरकुल अनुदान: रु. १,२०,००० (डोंगराळ भागात रु. १.३० लाख) + मनरेगा मजुरी (सुमारे रु. २४,०००) + स्वच्छ भारत शौचालय अनुदान (रु. १२,०००) = एकूण सुमारे रु. १,५६,०००.",
+      "Amount_Value": "156000",
+      "Currency": "INR",
+      "Frequency": "Four Stage-wise Installments",
+      "Duration": "Construction period (Plinth, Lintel, Slab, Completion)",
+      "Conditions_EN": "Minimum 269 sq. ft. pucca construction; geo-tagged stage photo verification.",
+      "Conditions_MR": "किमान २६९ चौ.फूट पक्के बांधकाम; जिओ-टॅग पडताळणीनुसार हप्ते वितरण.",
+      "Maximum_Limit": "Rs. 1,56,000 in Rural areas",
+      "Source_Document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Benefit_ID": "S017_B02",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Benefit_Type": "Housing Grant Subsidy",
+      "Benefit_Description_EN": "Financial subsidy of Rs. 2,50,000 per dwelling unit for urban areas and municipal corporations disbursed in four construction stages.",
+      "Benefit_Description_MR": "नागरी व महानगरपालिका क्षेत्रातील लाभार्थ्यांसाठी रु. २,५०,००० (अडीच लाख) घरकुल अनुदान.",
+      "Amount_Value": "250000",
+      "Currency": "INR",
+      "Frequency": "Four Installments",
+      "Duration": "Project construction cycle",
+      "Conditions_EN": "Municipal council/corporation limits, 269 sq. ft. carpet area.",
+      "Conditions_MR": "नागरी भागात स्वतःच्या जागेवर अथवा बहुमजली प्रकल्पात पक्के घर.",
+      "Maximum_Limit": "Rs. 2,50,000 in Urban areas",
+      "Source_Document": "SJSA_Ramai_Awas_Scheme_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S017_D01",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Document_Name_EN": "Caste Certificate (SC / Neo-Buddhist)",
+      "Document_Name_MR": "जात प्रमाणपत्र (अनुसूचित जाती/नवबौद्ध)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Caste verification",
+      "Condition_Under_Which_Required_MR": "प्रवर्ग पुरावा",
+      "Issuing_Authority_EN": "Sub-Divisional Officer (SDO)",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी",
+      "Document_Description_Notes": "Proof of SC/Nav-Bauddha status.",
+      "Source_Document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S017_D02",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Document_Name_EN": "Proof of Land / Plot Possession (7/12, 8A, Gram Panchayat Form 8, or City Survey PR Card)",
+      "Document_Name_MR": "जागा मालकी पुरावा (७/१२, ८-अ, ग्रामपंचायत नमुना ८ किंवा नगर भूमापन पीआर कार्ड)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proving legal site for house construction",
+      "Condition_Under_Which_Required_MR": "घरकुल बांधकामासाठी जागेचा हक्क",
+      "Issuing_Authority_EN": "Talathi / Gram Panchayat / City Survey Office",
+      "Issuing_Authority_MR": "तलाठी / ग्रामपंचायत / भूमी अभिलेख",
+      "Document_Description_Notes": "Title document or gaothan residential site permission.",
+      "Source_Document": "Ramai_Awas_Official_Government_Resolution_13-02-2019.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Doc_Checklist_ID": "S017_D03",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Document_Name_EN": "Income Certificate (Tahsildar) / BPL Survey Proof",
+      "Document_Name_MR": "उत्पन्न प्रमाणपत्र (तहसीलदार) अथवा बीपीएल दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Income criteria (Rural <= 1L, Urban <= 3L)",
+      "Condition_Under_Which_Required_MR": "उत्पन्न मर्यादा पडताळणी",
+      "Issuing_Authority_EN": "Tahsildar",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Valid annual family income certificate.",
+      "Source_Document": "SJSA_Ramai_Awas_Scheme_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S017_APP",
+    "Scheme_ID": "S017",
+    "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+    "Application_Mode": "Rural: Gram Sabha / Urban: Municipal Council",
+    "Application_Portal_Name": "MahaAwaas Portal / SJSA Office",
+    "Application_Portal_URL": "https://mahaawaas.org",
+    "Application_Steps_EN": "1. Rural: Beneficiary submits application to Gram Panchayat; Gram Sabha verifies houseless status and prepares priority waiting list (Pratiksha Yadi).\n2. Panchayat Samiti Block Development Officer (BDO) consolidates list and forwards to Zilla Parishad.\n3. Urban: Applications submitted to local Municipal Council / Corporation; verified by Urban Project Cell.\n4. District Level Committee headed by Guardian Minister / District Collector sanctions beneficiaries.\n5. Work orders issued; funds released in 4 installments directly to bank account based on geo-tagged construction stages (AwaasSoft).",
+    "Application_Steps_MR": "१. ग्रामीण: अर्जदाराने ग्रामपंचायतीत अर्ज करावा; ग्रामसभेत बेघर स्थितीची पडताळणी होऊन प्रतीक्षा यादी तयार होते.\n२. पंचायत समितीच्या गट विकास अधिकाऱ्यांमार्फत (BDO) प्रस्ताव जिल्हा परिषदेकडे पाठवला जातो.\n३. नागरी: स्थानिक नगरपालिका किंवा महानगरपालिकेत अर्ज सादर केला जातो.\n४. जिल्हास्तरीय समितीकडून मंजुरी मिळाल्यानंतर घरकुलाची कार्यपत्रिका (Work Order) दिली जाते.\n५. कामाच्या प्रगतीनुसार (जिओ-टॅग छायाचित्रे) ४ हप्त्यांमध्ये अनुदान थेट बँक खात्यात जमा केले जाते.",
+    "Required_Forms": "Ramai Awas Application Form, Land Title Declaration & Non-Pucca House Affidavit",
+    "Application_Fee": "Free (No fee)",
+    "Application_Deadline": "Continuous selection through Gram Sabha and annual district targets",
+    "Renewal_Process_EN": "Not applicable (One-time house sanction per family).",
+    "Renewal_Process_MR": "लागू नाही (कुटुंबासाठी एकवेळ कायमस्वरूपी घरकुल).",
+    "Responsible_Officer_Department": "CEO, Zilla Parishad & District Assistant Commissioner, Social Welfare / Municipal Commissioner",
+    "Source_Document": "Ramai_Awas_Government_Resolution_30-09-2016.pdf",
+    "Source_Page_Reference": "p. 3-4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S017_Q01",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Question_EN": "Who is eligible for Ramai Awas Gharkul Yojana?",
+      "Question_MR": "रमाई आवास घरकुल योजनेसाठी कोण पात्र आहे?",
+      "Answer_EN": "Houseless or kutcha-dwelling families belonging to Scheduled Caste (SC) or Neo-Buddhist communities who have lived in Maharashtra for at least 15 years and do not own a pucca house anywhere in India.",
+      "Answer_MR": "महाराष्ट्रात किमान १५ वर्षे वास्तव्य असणारे, स्वतःचे पक्के घर नसलेले आणि कच्च्या घरात अथवा झोपडीत राहणारे अनुसूचित जाती व नवबौद्ध प्रवर्गातील कुटुंबे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Ramai_Awas_Government_Resolution_30-09-2016.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S017_Q02",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Question_EN": "What is the total financial subsidy for rural and urban house construction?",
+      "Question_MR": "ग्रामीण व नागरी भागासाठी घरकुलाचे एकूण किती अनुदान मिळते?",
+      "Answer_EN": "In rural areas, total assistance is ~Rs. 1,56,000 (Rs. 1,20,000 base + Rs. 24,000 MGNREGA wages + Rs. 12,000 toilet grant). In urban / municipal corporation areas, the subsidy is Rs. 2,50,000 per dwelling unit.",
+      "Answer_MR": "ग्रामीण भागात एकूण सुमारे रु. १,५६,००० (घरकुल रु. १.२० लाख + मनरेगा मजुरी रु. २४,००० + शौचालय रु. १२,०००); तर नागरी व महानगरपालिका क्षेत्रात रु. २,५०,००० अनुदान मिळते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Ramai_Awas_Official_Government_Resolution_13-02-2019.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S017_Q03",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Question_EN": "Can a person without land get a house under Ramai Awas Yojana?",
+      "Question_MR": "स्वतःची जागा नसणाऱ्या व्यक्तीला रमाई आवास योजनेतून घर मिळू शकते का?",
+      "Answer_EN": "The beneficiary must have land. However, under Pandit Deendayal Upadhyay Gharkul Jaga Kharedi Yojana, landless beneficiaries can receive up to Rs. 50,000 assistance to purchase a house plot, or receive government gaothan land.",
+      "Answer_MR": "घरकुल बांधण्यासाठी जागा असणे आवश्यक आहे; मात्र जागा नसलेल्या बेघरांना पंडित दीनदयाळ उपाध्याय योजनेअंतर्गत जागा खरेदीसाठी रु. ५०,००० पर्यंत अनुदान किंवा शासकीय जागा दिली जाते.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Ramai_Awas_Scheme_Specification.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S017_Q04",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Question_EN": "What is the minimum carpet area mandated for the house?",
+      "Question_MR": "घरकुलाचे किमान चटईक्षेत्र (कार्पेट एरिया) किती असावे लागते?",
+      "Answer_EN": "The beneficiary must construct a permanent pucca house having a minimum carpet area of 269 square feet (including a functional sanitary toilet).",
+      "Answer_MR": "किमान २६९ चौरस फूट चटईक्षेत्राचे पक्के घरकुल (स्वच्छ शौचालयासह) बांधणे बंधनकारक आहे.",
+      "Topic_Category": "General",
+      "Source_Reference": "Ramai_Awas_Government_Resolution_30-09-2016.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S017_Q05",
+      "Scheme_ID": "S017",
+      "Scheme_Name": "Ramai Awas Gharkul Yojana (Rural & Urban)",
+      "Question_EN": "How are the subsidy installments disbursed during construction?",
+      "Question_MR": "घरकुल बांधकामादरम्यान अनुदानाचे हप्ते कसे मिळतात?",
+      "Answer_EN": "Disbursed in 4 stages directly into the beneficiary bank account: 1st on issuance of work order / plinth start, 2nd on plinth completion, 3rd on lintel/roof slab level, and 4th on completion with geo-tagged verification.",
+      "Answer_MR": "अनुदान ४ टप्प्यांत थेट बँक खात्यात मिळते: कार्यपत्रिका/जोते पातळी, लिंटेल पातळी, स्लॅब पातळी आणि रंगकाम/शौचालयासह पूर्ण झाल्यावर (AwaasSoft जिओ-टॅग पडताळणी).",
+      "Topic_Category": "Application",
+      "Source_Reference": "Ramai_Awas_Official_Government_Resolution_13-02-2019.pdf (p. 3)"
+    }
+  ]
+}

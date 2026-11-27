@@ -1,0 +1,249 @@
+{
+  "scheme_id": "S006",
+  "scheme_name": {
+    "en": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+    "mr": "डॉ. बाबासाहेब आंबेडकर कृषी स्वावलंबन योजना"
+  },
+  "department": {
+    "en": "Department of Agriculture, Government of Maharashtra",
+    "mr": "कृषी विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Agriculture",
+  "brief_description": {
+    "en": "Special irrigation development scheme for Scheduled Caste and Nav-Bauddha farmers providing substantial financial assistance for new wells, well repairs, in-well boring, solar/electric pumps, and micro-irrigation sets.",
+    "mr": "अनुसूचित जाती व नवबौद्ध शेतकऱ्यांचे उत्पन्न वाढवण्यासाठी आणि शाश्वत सिंचन सुविधा उपलब्ध करून देण्यासाठी नवीन विहीर (रु. २.५ लाख), जुनी विहीर दुरुस्ती, शेततळे, तुषार व ठिबक सिंचनासाठी अनुदान देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Scheduled Caste (SC) and Neo-Buddhist farmers owning 0.20 to 6.0 hectares of agricultural land with annual income up to Rs. 1,50,000.",
+    "mr": "किमान ०.२० हेक्टर ते ६.०० हेक्टर शेतजमीन असणारे व रु. १.५० लाखांच्या मर्यादेत वार्षिक उत्पन्न असलेले अनुसूचित जाती व नवबौद्ध शेतकरी."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mahadbt.maharashtra.gov.in/Farmer/Login/Login",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Department_of_Agriculture_Portal_Overview.pdf (p. 1-4); MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf (p. 1-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S006_R01",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "in",
+      "Condition_Value_EN": "Scheduled Caste (SC) / Neo-Buddhist (Nav-Bauddha)",
+      "Condition_Value_MR": "अनुसूचित जाती (SC) किंवा नवबौद्ध शेतकरी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Farmer must belong to Scheduled Caste (SC) or Neo-Buddhist community of Maharashtra.",
+      "Rule_Description_MR": "शेतकरी हा महाराष्ट्र राज्यातील अनुसूचित जाती अथवा नवबौद्ध प्रवर्गातील असणे अनिवार्य आहे.",
+      "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S006_R02",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 1,50,000 per annum",
+      "Condition_Value_MR": "वार्षिक कौटुंबिक उत्पन्न रु. १,५०,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income from all sources must not exceed Rs. 1,50,000.",
+      "Rule_Description_MR": "तहसीलदार यांनी दिलेले कुटुंबाचे एकूण वार्षिक उत्पन्न रु. १,५०,००० च्या मर्यादेत असावे.",
+      "Source_Document": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S006_R03",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Condition_Type": "Landholding",
+      "Field_Name": "land_area_hectares",
+      "Operator": "between",
+      "Condition_Value_EN": "0.20 Hectare to 6.0 Hectares",
+      "Condition_Value_MR": "किमान ०.२० हेक्टर ते कमाल ६.०० हेक्टर",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Farmer must possess cultivable land between minimum 0.20 hectare (0.5 acre) and maximum 6.0 hectares.",
+      "Rule_Description_MR": "शेतकऱ्याच्या नावावर किमान ०.२० हेक्टर (अर्धा एकर) ते कमाल ६.०० हेक्टरपर्यंत शेती असावी.",
+      "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S006_R04",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Condition_Type": "Irrigation_Status",
+      "Field_Name": "existing_well_status",
+      "Operator": "==",
+      "Condition_Value_EN": "No functional well on the proposed plot",
+      "Condition_Value_MR": "प्रस्तावित जागेवर आधीपासून अस्तित्वात असलेली विहीर नसावी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "Yes",
+      "Rule_Description_EN": "For new well subsidy, the farmer must not already have a functional irrigation well on that survey number.",
+      "Rule_Description_MR": "नवीन विहिरीच्या लाभासाठी त्या जागेवर आधीपासून पाण्याची विहीर नसावी (कृषी अधिकाऱ्याचे प्रमाणपत्र आवश्यक).",
+      "Source_Document": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S006_B01",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Benefit_Type": "Subsidy",
+      "Benefit_Description_EN": "Financial subsidy up to Rs. 2,50,000 for construction of a new open irrigation well (Navin Vihir).",
+      "Benefit_Description_MR": "नवीन सिंचन विहीर खोदण्यासाठी कमाल रु. २,५०,००० पर्यंतचे अनुदान.",
+      "Amount_Value": "Up to 250000",
+      "Currency": "INR",
+      "Frequency": "One-time (in stages)",
+      "Duration": "Project completion period",
+      "Conditions_EN": "SC/Neo-Buddhist farmer; no existing well; technical groundwater feasibility.",
+      "Conditions_MR": "अनुसूचित जातीचा शेतकरी; जागेवर विहीर नसणे व भूजल सर्वेक्षण अहवाल आवश्यक.",
+      "Maximum_Limit": "Rs. 2,50,000 for New Well",
+      "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Benefit_ID": "S006_B02",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Benefit_Type": "Subsidy",
+      "Benefit_Description_EN": "Subsidies for well repairs (up to Rs. 50,000), in-well bore (up to Rs. 20,000), electric/solar pump set (up to Rs. 25,000), drip/sprinkler micro-irrigation.",
+      "Benefit_Description_MR": "जुनी विहीर दुरुस्ती (रु. ५०,०००), इनवेल बोअरिंग (रु. २०,०००), कृषिपंप संच (रु. २५,०००) व सूक्ष्म सिंचनासाठी अनुदान.",
+      "Amount_Value": "20000 to 50000",
+      "Currency": "INR",
+      "Frequency": "One-time per component",
+      "Duration": "As per approved package",
+      "Conditions_EN": "Individual component limits apply as per government schedule.",
+      "Conditions_MR": "घटकनिहाय विहित मर्यादेत अनुदान अनुज्ञेय राहील.",
+      "Maximum_Limit": "Component-specific ceiling",
+      "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S006_D01",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Document_Name_EN": "Caste Certificate (SC / Neo-Buddhist)",
+      "Document_Name_MR": "जात प्रमाणपत्र (अनुसूचित जाती/नवबौद्ध)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Category proof",
+      "Condition_Under_Which_Required_MR": "प्रवर्ग पडताळणी",
+      "Issuing_Authority_EN": "Sub-Divisional Magistrate",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी",
+      "Document_Description_Notes": "Certified SC certificate.",
+      "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S006_D02",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Document_Name_EN": "Income Certificate (<= Rs. 1.5 Lakh)",
+      "Document_Name_MR": "उत्पन्न प्रमाणपत्र (१.५ लाखांपर्यंत)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Income verification",
+      "Condition_Under_Which_Required_MR": "उत्पन्न पडताळणी",
+      "Issuing_Authority_EN": "Tahsildar",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Current financial year income proof.",
+      "Source_Document": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Doc_Checklist_ID": "S006_D03",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Document_Name_EN": "No-Well Certificate from Agriculture Officer",
+      "Document_Name_MR": "जागेवर आधीपासून विहीर नसल्याचा कृषी अधिकाऱ्याचा दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "For New Well sanction",
+      "Condition_Under_Which_Required_MR": "नवीन विहिरीच्या मंजुरीसाठी",
+      "Issuing_Authority_EN": "Taluka Agriculture Officer / Agriculture Assistant",
+      "Issuing_Authority_MR": "तालुका कृषी अधिकारी / कृषी सहाय्यक",
+      "Document_Description_Notes": "Certifies spot inspection finding no existing well on survey number.",
+      "Source_Document": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S006_APP",
+    "Scheme_ID": "S006",
+    "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+    "Application_Mode": "Online",
+    "Application_Portal_Name": "MahaDBT Farmer Schemes Portal",
+    "Application_Portal_URL": "https://mahadbt.maharashtra.gov.in/Farmer/Login/Login",
+    "Application_Steps_EN": "1. Login to MahaDBT Farmer portal with Aadhaar.\n2. Select Special Component Scheme (Dr. Babasaheb Ambedkar Krushi Swavalamban).\n3. Choose component: New Well / Well Repair / Micro-irrigation / Pump set.\n4. Upload 7/12 extract, caste certificate, income certificate, and no-well declaration.\n5. Scrutiny by Taluka Agriculture Officer (TAO), lottery selection, administrative approval (Prashaskiya Manyata), spot verification, and stage-wise subsidy disbursement upon completion.",
+    "Application_Steps_MR": "१. महाडीबीटी शेतकरी पोर्टलवर आधार लॉगिन करा.\n२. विशेष घटक योजना (डॉ. बाबासाहेब आंबेडकर कृषी स्वावलंबन) निवडा.\n३. घटक निवडा (नवीन विहीर / जुनी विहीर दुरुस्ती / पंप / ठिबक).\n४. ७/१२, जात दाखला, उत्पन्न दाखला व विहीर नसलेले घोषणापत्र अपलोड करा.\n५. ऑनलाइन लॉटरी व कृषी अधिकाऱ्यांच्या स्थळ पाहणीनंतर प्रशासकीय मान्यता दिली जाते व काम पूर्ण झाल्यावर टप्प्याटप्प्याने अनुदान जमा होते.",
+    "Required_Forms": "MahaDBT Online Farmer Application & Self-Declaration",
+    "Application_Fee": "Rs. 23.60 online portal processing fee on MahaDBT",
+    "Application_Deadline": "Annual portal window announced by Agriculture Department",
+    "Renewal_Process_EN": "One-time package per beneficiary family; subsequent components permitted based on guidelines.",
+    "Renewal_Process_MR": "नवीन विहिरीचा लाभ एकदाच मिळतो; उर्वरित घटकांचा लाभ नियमानुसार घेता येतो.",
+    "Responsible_Officer_Department": "Taluka Agriculture Officer (TAO) & District Superintending Agriculture Officer",
+    "Source_Document": "Department_of_Agriculture_Portal_Overview.pdf",
+    "Source_Page_Reference": "p. 3-4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S006_Q01",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Question_EN": "What is the maximum subsidy for a new well under Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana?",
+      "Question_MR": "डॉ. बाबासाहेब आंबेडकर कृषी स्वावलंबन योजनेअंतर्गत नवीन विहिरीसाठी कमाल किती अनुदान मिळते?",
+      "Answer_EN": "The maximum subsidy for constructing a new open irrigation well is Rs. 2,50,000, disbursed in stages based on physical progress.",
+      "Answer_MR": "नवीन विहीर खोदण्यासाठी जास्तीत जास्त रु. २,५०,००० पर्यंत अनुदान कामाच्या टप्प्यांनुसार दिले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Department_of_Agriculture_Portal_Overview.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S006_Q02",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Question_EN": "What is the landholding requirement for SC farmers under this scheme?",
+      "Question_MR": "या योजनेसाठी अनुसूचित जातीच्या शेतकऱ्याकडे किती शेतजमीन असणे आवश्यक आहे?",
+      "Answer_EN": "The farmer must own between 0.20 hectare (0.5 acre) and 6.0 hectares of cultivable land in Maharashtra.",
+      "Answer_MR": "शेतकऱ्याच्या नावावर किमान ०.२० हेक्टर (अर्धा एकर) ते कमाल ६.०० हेक्टरपर्यंत शेती असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Department_of_Agriculture_Portal_Overview.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S006_Q03",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Question_EN": "What is the family income limit for this scheme?",
+      "Question_MR": "या योजनेसाठी वार्षिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "The annual family income must not exceed Rs. 1,50,000 per annum certified by the Tahsildar.",
+      "Answer_MR": "सक्षम तहसीलदार यांनी प्रमाणित केलेले वार्षिक कौटुंबिक उत्पन्न रु. १,५०,००० किंवा त्यापेक्षा कमी असावे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S006_Q04",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Question_EN": "Can a farmer who already has a functional well apply for a new well subsidy?",
+      "Question_MR": "ज्या शेतकऱ्याकडे आधीच विहीर आहे, तो नवीन विहिरीसाठी अर्ज करू शकतो का?",
+      "Answer_EN": "No. A certificate from the Agriculture Officer confirming that no functional well exists on that land parcel is mandatory for new well approval.",
+      "Answer_MR": "नाही. नवीन विहिरीसाठी संबंधित जागेवर आधीपासून विहीर नसणे आवश्यक आहे; मात्र जुनी विहीर असल्यास दुरुस्ती किंवा पंपासाठी लाभ घेता येतो.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "MahaDBT_Farmer_Portal_Login_and_Guidelines.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S006_Q05",
+      "Scheme_ID": "S006",
+      "Scheme_Name": "Dr. Babasaheb Ambedkar Krushi Swavalamban Yojana",
+      "Question_EN": "How are beneficiaries selected under this scheme?",
+      "Question_MR": "लाभार्थ्यांची निवड कशी केली जाते?",
+      "Answer_EN": "Applications are submitted online via MahaDBT Farmer Portal and selection is made transparently through an automated online lottery system.",
+      "Answer_MR": "महाडीबीटी शेतकरी पोर्टलवर ऑनलाइन अर्ज मागवले जातात व पारदर्शक संगणकीय सोडतीद्वारे (Online Lottery) पात्र लाभार्थ्यांची निवड होते.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Department_of_Agriculture_Portal_Overview.pdf (p. 4)"
+    }
+  ]
+}

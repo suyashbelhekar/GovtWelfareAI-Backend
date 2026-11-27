@@ -1,0 +1,216 @@
+{
+  "scheme_id": "S013",
+  "scheme_name": {
+    "en": "Mukhyamantri Vayoshri Yojana",
+    "mr": "मुख्यमंत्री वयोश्री योजना"
+  },
+  "department": {
+    "en": "Social Justice and Special Assistance Department, Maharashtra",
+    "mr": "सामाजिक न्याय व विशेष सहाय्य विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Senior Citizens and Disability Welfare",
+  "brief_description": {
+    "en": "Welfare scheme providing one-time financial assistance of Rs. 3,000 directly via DBT to senior citizens aged 65 and above suffering from age-related physical infirmities/disabilities to purchase essential assistive and daily living devices.",
+    "mr": "६५ वर्षे व त्यावरील ज्येष्ठ नागरिकांना वयोमानानुसार येणारे शारीरिक अपंगत्व किंवा दुर्बलता निवारणासाठी आवश्यक सहाय्यक उपकरणे (चष्मा, काठी, श्रवणयंत्र, व्हीलचेअर इ.) खरेदी करण्यासाठी रु. ३,००० ची एकवेळ थेट आर्थिक मदत देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Senior citizens aged 65 years and above residing in Maharashtra with annual family income up to Rs. 2,00,000 suffering from age-related physical disabilities.",
+    "mr": "६५ वर्षे व त्यावरील वयाचे, २ लाख रुपयांपर्यंत वार्षिक उत्पन्न असणारे आणि वयोपरत्वे अपंगत्व किंवा दुर्बलतेने ग्रस्त ज्येष्ठ नागरिक."
+  },
+  "status": "Active",
+  "official_portal_url": "https://sjsa.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "SJSA_Department_Official_Portal_Overview.pdf (p. 2-5)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S013_R01",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Condition_Type": "Age",
+      "Field_Name": "age",
+      "Operator": ">=",
+      "Condition_Value_EN": "65 years and above",
+      "Condition_Value_MR": "किमान ६५ वर्षे पूर्ण",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant senior citizen must be 65 years of age or older.",
+      "Rule_Description_MR": "ज्येष्ठ नागरिकाचे वय ६५ वर्षे किंवा त्याहून अधिक असणे आवश्यक आहे.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Rule_ID": "S013_R02",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 2,00,000 per annum",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. २,००,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family gross income must not exceed Rs. 2,00,000 per annum.",
+      "Rule_Description_MR": "कुटुंबाचे एकत्रित वार्षिक उत्पन्न रु. २,००,००० पेक्षा जास्त नसावे.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Rule_ID": "S013_R03",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Condition_Type": "Health_Condition",
+      "Field_Name": "physical_disability_infirmity",
+      "Operator": "==",
+      "Condition_Value_EN": "Suffering from Age-Related Disability or Infirmity",
+      "Condition_Value_MR": "वयोपरत्वे येणारे शारीरिक दुर्बलत्व / अपंगत्व (श्रवण, दृष्टी, चलनवलन)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Must suffer from age-related physical limitations requiring assistive devices (spectacles, hearing aids, walking stick, wheelchair, etc.).",
+      "Rule_Description_MR": "वयोमानामुळे सहाय्यक उपकरणांची आवश्यकता असल्याचे वैद्यकीय प्रमाणपत्र असावे.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 4"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S013_B01",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Benefit_Type": "Direct Benefit Transfer / In-Kind",
+      "Benefit_Description_EN": "One-time cash grant of Rs. 3,000 deposited via DBT to purchase assistive devices (spectacles, folding walker, wheelchair, lumbar belt, cervical collar, hearing aids, walking stick with tripod), or provided in-kind via camp.",
+      "Benefit_Description_MR": "सहाय्यक उपकरणे (चष्मा, काठी, श्रवणयंत्र, वॉकर, व्हीलचेअर, बेल्ट इ.) खरेदी करण्यासाठी रु. ३,००० चे एकवेळ थेट आर्थिक सहाय्य (DBT).",
+      "Amount_Value": "3000",
+      "Currency": "INR",
+      "Frequency": "One-time",
+      "Duration": "One-time grant per senior citizen",
+      "Conditions_EN": "Age 65+, income <= 2L, disability/infirmity medical certificate.",
+      "Conditions_MR": "६५ वर्षे वय, २ लाखांपर्यंत उत्पन्न व वैद्यकीय अधिकाऱ्याचे दुर्बलता प्रमाणपत्र.",
+      "Maximum_Limit": "Rs. 3,000",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 4"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S013_D01",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Document_Name_EN": "Aadhaar Card with Bank Seeding",
+      "Document_Name_MR": "बँक संलग्न आधार कार्ड",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "DBT transfer and age verification",
+      "Condition_Under_Which_Required_MR": "थेट लाभासाठी व वयाची खात्री करण्यासाठी",
+      "Issuing_Authority_EN": "UIDAI & Bank",
+      "Issuing_Authority_MR": "युआयडीएआय व बँक",
+      "Document_Description_Notes": "Proof that age is >= 65 and account is active.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S013_D02",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Document_Name_EN": "Income Certificate (<= Rs. 2,00,000) or Yellow/Orange Ration Card",
+      "Document_Name_MR": "उत्पन्न प्रमाणपत्र (रु. २ लाखांपर्यंत) अथवा पिवळे/केशरी रेशन कार्ड",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Income verification",
+      "Condition_Under_Which_Required_MR": "आर्थिक पडताळणी",
+      "Issuing_Authority_EN": "Tahsildar / Food & Civil Supplies",
+      "Issuing_Authority_MR": "तहसीलदार / पुरवठा अधिकारी",
+      "Document_Description_Notes": "Revenue certificate or priority ration card.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S013_D03",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Document_Name_EN": "Medical Certificate of Physical Infirmity / Assistive Device Need",
+      "Document_Name_MR": "शारीरिक दुर्बलता / सहाय्यक उपकरणांची गरज असल्याचा वैद्यकीय दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Assessing need for devices",
+      "Condition_Under_Which_Required_MR": "उपकरणांची आवश्यकता तपासण्यासाठी",
+      "Issuing_Authority_EN": "Govt Medical Officer / Civil Surgeon / Primary Health Centre",
+      "Issuing_Authority_MR": "शासकीय वैद्यकीय अधिकारी / जिल्हा शल्यचिकित्सक",
+      "Document_Description_Notes": "Certifies requirement of spectacles, walker, hearing aid, etc.",
+      "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 5"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S013_APP",
+    "Scheme_ID": "S013",
+    "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+    "Application_Mode": "Online / Camp / District Office",
+    "Application_Portal_Name": "Social Justice Department Portal & Aaple Sarkar",
+    "Application_Portal_URL": "https://sjsa.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Senior citizen or representative registers on the department portal or attends designated district screening camps.\n2. Submit Aadhaar card, age proof (65+), income certificate / ration card, and bank details.\n3. Undergo basic health checkup by Medical Officer to verify assistive device requirements.\n4. Proposal scrutinized by District Social Welfare Officer / Assistant Commissioner.\n5. Financial assistance of Rs. 3,000 credited directly into senior citizen's bank account via DBT.",
+    "Application_Steps_MR": "१. ज्येष्ठ नागरिक किंवा नातेवाईकांनी समाजकल्याण पोर्टलवर अथवा आयोजित तपासणी शिबिरांमध्ये नोंदणी करावी.\n२. आधार कार्ड, वयाचा पुरावा (६५+ वर्षे), उत्पन्न दाखला व बँक पासबुक सादर करावे.\n३. वैद्यकीय अधिकाऱ्यांकडून उपकरणांच्या गरजेबाबत तपासणी केली जाते.\n४. जिल्हा समाजकल्याण अधिकाऱ्यांच्या मंजुरीनंतर रु. ३,००० ची रक्कम थेट बँक खात्यात जमा केली जाते.",
+    "Required_Forms": "Mukhyamantri Vayoshri Application Form & Medical Evaluation Slip",
+    "Application_Fee": "Free (No fee)",
+    "Application_Deadline": "Continuous / As per district camp schedules",
+    "Renewal_Process_EN": "One-time equipment assistance scheme; replacement cycles as per subsequent state notifications.",
+    "Renewal_Process_MR": "एकवेळ सहाय्य योजना.",
+    "Responsible_Officer_Department": "Assistant Commissioner / District Social Welfare Officer (Zilla Parishad)",
+    "Source_Document": "SJSA_Department_Official_Portal_Overview.pdf",
+    "Source_Page_Reference": "p. 5"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S013_Q01",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Question_EN": "What is the financial benefit provided under Mukhyamantri Vayoshri Yojana?",
+      "Question_MR": "मुख्यमंत्री वयोश्री योजनेअंतर्गत किती आर्थिक मदत दिली जाते?",
+      "Answer_EN": "A one-time financial assistance of Rs. 3,00,000 is directly credited into the Aadhaar-linked bank account of the eligible senior citizen to purchase assistive devices (spectacles, hearing aids, wheelchair, walking sticks).",
+      "Answer_MR": "पात्र ज्येष्ठ नागरिकांच्या आधार संलग्न बँक खात्यात आवश्यक सहाय्यक उपकरणे (चष्मा, काठी, श्रवणयंत्र, वॉकर, व्हीलचेअर इ.) खरेदी करण्यासाठी रु. ३,००० चे एकवेळ थेट आर्थिक सहाय्य दिले जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "SJSA_Department_Official_Portal_Overview.pdf (p. 4)"
+    },
+    {
+      "FAQ_ID": "S013_Q02",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Question_EN": "What is the age requirement for Mukhyamantri Vayoshri Yojana?",
+      "Question_MR": "मुख्यमंत्री वयोश्री योजनेसाठी वयोमर्यादा काय आहे?",
+      "Answer_EN": "Senior citizens must be 65 years of age or older to be eligible for this scheme.",
+      "Answer_MR": "ज्येष्ठ नागरिकाचे वय ६५ वर्षे किंवा त्याहून अधिक असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Department_Official_Portal_Overview.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S013_Q03",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Question_EN": "What is the family income limit for Mukhyamantri Vayoshri Yojana?",
+      "Question_MR": "या योजनेसाठी कौटुंबिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "The annual family income must not exceed Rs. 2,00,000 per annum.",
+      "Answer_MR": "वार्षिक कौटुंबिक उत्पन्न रु. २,००,००० च्या मर्यादेत असावे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Department_Official_Portal_Overview.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S013_Q04",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Question_EN": "Which specific assistive devices can be purchased using this grant?",
+      "Question_MR": "या अनुदानातून कोणती विशिष्ट उपकरणे खरेदी करता येतात?",
+      "Answer_EN": "Spectacles, walking stick with tripod, folding walker, wheelchair, lumbar belt, cervical collar, and knee braces for age-related infirmities.",
+      "Answer_MR": "चष्मा, श्रवणयंत्र, तीन पायांची काठी, वॉकर, व्हीलचेअर, कंबर पट्टा (लंबर बेल्ट) व मानेचा पट्टा (सर्व्हायकल कॉलर).",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "SJSA_Department_Official_Portal_Overview.pdf (p. 4)"
+    },
+    {
+      "FAQ_ID": "S013_Q05",
+      "Scheme_ID": "S013",
+      "Scheme_Name": "Mukhyamantri Vayoshri Yojana",
+      "Question_EN": "Can a senior citizen already receiving Shravanbal pension apply for Vayoshri Yojana?",
+      "Question_MR": "आधीच श्रावणबाळ पेन्शन घेणारे ज्येष्ठ नागरिक वयोश्री योजनेचा लाभ घेऊ शकतात का?",
+      "Answer_EN": "Yes. Vayoshri Yojana provides a one-time equipment grant for physical mobility and does not bar recipients from drawing their monthly destitute pension.",
+      "Answer_MR": "होय. वयोश्री योजना हे उपकरण खरेदीसाठीचे एकवेळ विशेष अनुदान आहे, त्यामुळे श्रावणबाळ पेन्शनधारकही पात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Department_Official_Portal_Overview.pdf (p. 5)"
+    }
+  ]
+}

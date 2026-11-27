@@ -1,0 +1,249 @@
+{
+  "scheme_id": "S003",
+  "scheme_name": {
+    "en": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+    "mr": "भारत सरकार मॅट्रिकोत्तर शिष्यवृत्ती योजना (अनुसूचित जाती)"
+  },
+  "department": {
+    "en": "Social Justice and Special Assistance Department (Directorate of Social Welfare)",
+    "mr": "सामाजिक न्याय व विशेष सहाय्य विभाग (समाजकल्याण संचालनालय)"
+  },
+  "level": "Centrally Sponsored",
+  "category": "Education",
+  "brief_description": {
+    "en": "Centrally sponsored scholarship providing 100% tuition fee reimbursement, examination fee reimbursement, and monthly maintenance allowance to Scheduled Caste and Neo-Buddhist students pursuing post-matriculation recognized courses.",
+    "mr": "इयत्ता दहावीनंतरच्या मान्यताप्राप्त अभ्यासक्रमात शिकणाऱ्या अनुसूचित जाती व नवबौद्ध विद्यार्थ्यांना १००% शिक्षण शुल्क, परीक्षा शुल्क व मासिक निर्वाह भत्ता देणारी केंद्र पुरस्कृत योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Scheduled Caste (SC) and Nav-Bauddha (Neo-Buddhist) students pursuing post-SSC education whose annual family income is up to Rs. 2,50,000.",
+    "mr": "दहावीनंतर उच्च शिक्षण घेणारे अनुसूचित जाती व नवबौद्ध विद्यार्थी (वार्षिक कौटुंबिक उत्पन्न रु. २,५०,००० पर्यंत)."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51A0A02D687C80DB323",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Social_Justice_Citizen_Charter_and_Rules.pdf (p. 7-14); MahaDBT_SC_PostMatric_Scholarship_Specification.pdf (p. 1-5); SJSA_Official_PostMatric_Scheme_Details.pdf (p. 1-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S003_R01",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "in",
+      "Condition_Value_EN": "Scheduled Caste (SC) / Neo-Buddhist (Nav-Bauddha)",
+      "Condition_Value_MR": "अनुसूचित जाती (SC) किंवा नवबौद्ध",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Student must belong to Scheduled Caste (SC) or Neo-Buddhist community of Maharashtra State.",
+      "Rule_Description_MR": "विद्यार्थी महाराष्ट्र राज्यातील अनुसूचित जाती अथवा नवबौद्ध प्रवर्गातील असणे अनिवार्य आहे.",
+      "Source_Document": "Social_Justice_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 8"
+    },
+    {
+      "Rule_ID": "S003_R02",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 2,50,000 per annum",
+      "Condition_Value_MR": "वार्षिक कौटुंबिक उत्पन्न रु. २,५०,००० किंवा त्यापेक्षा कमी",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Total family annual income from all sources must not exceed Rs. 2,50,000 as per GoI guidelines.",
+      "Rule_Description_MR": "सर्व मार्गांनी मिळणारे पालकांचे एकत्रित वार्षिक उत्पन्न रु. २.५० लाखांपेक्षा जास्त नसावे.",
+      "Source_Document": "MahaDBT_SC_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S003_R03",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Condition_Type": "Academic",
+      "Field_Name": "education_level",
+      "Operator": ">=",
+      "Condition_Value_EN": "Post-Matric (Post-10th Standard recognized courses)",
+      "Condition_Value_MR": "दहावीनंतरचे (मॅट्रिकोत्तर) मान्यताप्राप्त शिक्षण",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Must be studying in recognized post-secondary / post-matriculation courses in recognized institutions.",
+      "Rule_Description_MR": "विद्यार्थी इयत्ता ११ वी, १२ वी, पदविका, पदवी किंवा पदव्युत्तर स्तरावर शिक्षण घेत असावा.",
+      "Source_Document": "SJSA_Official_PostMatric_Scheme_Details.pdf",
+      "Source_Page_Reference": "p. 1"
+    },
+    {
+      "Rule_ID": "S003_R04",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Condition_Type": "Family_Limit",
+      "Field_Name": "male_children_count",
+      "Operator": "<=",
+      "Condition_Value_EN": "Maximum 2 male children per family (No limit for girls)",
+      "Condition_Value_MR": "कुटुंबातील जास्तीत जास्त २ मुले (मुलींसाठी मर्यादा नाही)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "Yes",
+      "Rule_Description_EN": "Restricted to maximum 2 boys per family; no limitation applies to girl children.",
+      "Rule_Description_MR": "एकाच पालकांच्या जास्तीत जास्त २ मुलांना लाभ मिळतो; मुलींसाठी ही अट लागू नाही.",
+      "Source_Document": "Social_Justice_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 10"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S003_B01",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Benefit_Type": "Fee Reimbursement",
+      "Benefit_Description_EN": "100% Tuition Fee, Examination Fee, Gymkhana, Library, and other non-refundable mandatory fees reimbursed to college.",
+      "Benefit_Description_MR": "१००% शिक्षण शुल्क, परीक्षा शुल्क आणि महाविद्यालयाचे अनिवार्य नियम्य शुल्क प्रतिपूर्ती.",
+      "Amount_Value": "100% of approved fee",
+      "Currency": "INR",
+      "Frequency": "Annual",
+      "Duration": "Full duration of the course",
+      "Conditions_EN": "Enrolled in recognized government or private un-aided higher education institute.",
+      "Conditions_MR": "मान्यताप्राप्त संस्थेत नियमित विद्यार्थी म्हणून नोंदणीकृत असावा.",
+      "Maximum_Limit": "Full approved fees",
+      "Source_Document": "Social_Justice_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 9"
+    },
+    {
+      "Benefit_ID": "S003_B02",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Benefit_Type": "Direct Benefit Transfer",
+      "Benefit_Description_EN": "Monthly Maintenance Allowance for day scholars and hostellers as per Course Group (Group 1 to Group 4).",
+      "Benefit_Description_MR": "अभ्यासक्रम गटानुसार (गट १ ते ४) मासिक निर्वाह भत्ता (वसतिगृहात राहणारे व डे स्कॉलर).",
+      "Amount_Value": "2500 to 13500",
+      "Currency": "INR",
+      "Frequency": "Annual (paid in installments)",
+      "Duration": "10 months per academic year",
+      "Conditions_EN": "Day Scholar: Rs. 2,500 to Rs. 7,000/yr; Hosteller: Rs. 4,000 to Rs. 13,500/yr depending on degree/diploma group.",
+      "Conditions_MR": "डे स्कॉलरसाठी रु. २,५०० ते ७,०००; वसतिगृह विद्यार्थ्यांसाठी रु. ४,००० ते १३,५०० प्रतिवर्ष.",
+      "Maximum_Limit": "Rs. 13,500 per annum",
+      "Source_Document": "MahaDBT_SC_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S003_D01",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Document_Name_EN": "Caste Certificate & Caste Validity Certificate",
+      "Document_Name_MR": "जात प्रमाणपत्र व जात पडताळणी प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of SC / Nav-Bauddha category",
+      "Condition_Under_Which_Required_MR": "अनुसूचित जाती व नवबौद्ध प्रवर्गाचा पुरावा",
+      "Issuing_Authority_EN": "Sub-Divisional Magistrate / Divisional Caste Scrutiny Committee",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी / जात पडताळणी समिती",
+      "Document_Description_Notes": "Caste validity certificate mandatory for degree/professional courses.",
+      "Source_Document": "Social_Justice_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 11"
+    },
+    {
+      "Doc_Checklist_ID": "S003_D02",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Document_Name_EN": "Income Certificate (<= Rs. 2.5 Lakh)",
+      "Document_Name_MR": "उत्पन्न प्रमाणपत्र (२.५ लाखांपर्यंत)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Income verification",
+      "Condition_Under_Which_Required_MR": "उत्पन्न पडताळणीसाठी",
+      "Issuing_Authority_EN": "Tahsildar",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Official revenue certificate stating gross income <= 2.5 Lakh.",
+      "Source_Document": "MahaDBT_SC_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S003_D03",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Document_Name_EN": "Previous Year Marksheet & College Bonafide",
+      "Document_Name_MR": "मागील वर्षाची गुणपत्रिका व बोनाफाईड प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of ongoing regular education",
+      "Condition_Under_Which_Required_MR": "शिक्षणाचा पुरावा",
+      "Issuing_Authority_EN": "College Principal / Registrar",
+      "Issuing_Authority_MR": "महाविद्यालयीन प्राचार्य",
+      "Document_Description_Notes": "Marksheet of qualifying exam and current year admission receipt.",
+      "Source_Document": "SJSA_Official_PostMatric_Scheme_Details.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S003_APP",
+    "Scheme_ID": "S003",
+    "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+    "Application_Mode": "Online",
+    "Application_Portal_Name": "MahaDBT Portal",
+    "Application_Portal_URL": "https://mahadbt.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Student registers on MahaDBT with Aadhaar authentication.\n2. Fill Social Justice Department profile with caste, caste certificate number, and Tahsildar income certificate.\n3. Select Post-Matric SC Scholarship and add current college admission details.\n4. Upload fee receipt, marksheet, and submit.\n5. Scrutinized by College, District Assistant Commissioner Social Welfare, and transferred via PFMS/DBT.",
+    "Application_Steps_MR": "१. महाडीबीटी पोर्टलवर आधार संलग्न नोंदणी करा.\n२. जात प्रमाणपत्र क्रमांक, जात वैधता व तहसीलदार उत्पन्न दाखला अपलोड करा.\n३. सामाजिक न्याय विभागांतर्गत 'भारत सरकार मॅट्रिकोत्तर शिष्यवृत्ती' निवडून अर्ज भरा.\n४. महाविद्यालय व सहाय्यक आयुक्त समाजकल्याण यांच्या मान्यतेनंतर पीएफएमएस द्वारे थेट लाभ हस्तांतरित होतो.",
+    "Required_Forms": "Online MahaDBT Application Form",
+    "Application_Fee": "Free",
+    "Application_Deadline": "Specified on MahaDBT for the academic cycle",
+    "Renewal_Process_EN": "Mandatory annual renewal on MahaDBT upon passing the previous examination and continuing studies.",
+    "Renewal_Process_MR": "मागील परीक्षा उत्तीर्ण झाल्यावर महाडीबीटीवर पुढील वर्षासाठी नूतनीकरण (Renewal) अर्ज भरावा लागतो.",
+    "Responsible_Officer_Department": "Commissioner of Social Welfare, Maharashtra State & District Assistant Commissioner",
+    "Source_Document": "Social_Justice_Citizen_Charter_and_Rules.pdf",
+    "Source_Page_Reference": "p. 12-14"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S003_Q01",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Question_EN": "What is the family income limit for the SC Post-Matric Scholarship?",
+      "Question_MR": "अनुसूचित जाती भारत सरकार मॅट्रिकोत्तर शिष्यवृत्तीसाठी कौटुंबिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "The annual family income from all sources must not exceed Rs. 2,50,000 per annum.",
+      "Answer_MR": "पालकांचे सर्व मार्गांनी मिळणारे एकत्रित वार्षिक कौटुंबिक उत्पन्न रु. २,५०,००० किंवा त्यापेक्षा कमी असणे आवश्यक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Social_Justice_Citizen_Charter_and_Rules.pdf (p. 8)"
+    },
+    {
+      "FAQ_ID": "S003_Q02",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Question_EN": "What benefits are covered under this GoI SC Post-Matric Scholarship?",
+      "Question_MR": "या योजनेअंतर्गत कोणते लाभ मिळतात?",
+      "Answer_EN": "100% tuition fees, exam fees, and other mandatory non-refundable college fees are reimbursed, and a monthly maintenance allowance is paid based on course group.",
+      "Answer_MR": "महाविद्यालयाचे १००% शिक्षण शुल्क व परीक्षा शुल्क माफी, तसेच अभ्यासक्रम गटानुसार मासिक निर्वाह भत्ता थेट विद्यार्थ्याला दिला जातो.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "MahaDBT_SC_PostMatric_Scholarship_Specification.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S003_Q03",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Question_EN": "Is Caste Validity Certificate mandatory for professional courses?",
+      "Question_MR": "व्यावसायिक अभ्यासक्रमांसाठी जात पडताळणी प्रमाणपत्र (Caste Validity) अनिवार्य आहे का?",
+      "Answer_EN": "Yes, Caste Validity Certificate issued by the Divisional Caste Scrutiny Committee is mandatory for degree and professional courses.",
+      "Answer_MR": "होय, पदवी व व्यावसायिक अभ्यासक्रमांच्या विद्यार्थ्यांसाठी जात पडताळणी प्रमाणपत्र अनिवार्य आहे.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "Social_Justice_Citizen_Charter_and_Rules.pdf (p. 11)"
+    },
+    {
+      "FAQ_ID": "S003_Q04",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Question_EN": "Does the two-child restriction apply to female students?",
+      "Question_MR": "दोन अपत्यांची अट विद्यार्थिनींना (मुलींना) लागू आहे का?",
+      "Answer_EN": "No. The two-child limitation is restricted only to boys of the same parents. Girl students are exempted from this limit.",
+      "Answer_MR": "नाही. एकाच पालकांच्या जास्तीत जास्त २ मुलांना ही अट लागू आहे; मुलींसाठी कोणतीही मर्यादा लागू नाही.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Social_Justice_Citizen_Charter_and_Rules.pdf (p. 10)"
+    },
+    {
+      "FAQ_ID": "S003_Q05",
+      "Scheme_ID": "S003",
+      "Scheme_Name": "Government of India Post-Matric Scholarship for Scheduled Caste Students",
+      "Question_EN": "What if an SC student's family income exceeds Rs. 2.5 Lakhs?",
+      "Question_MR": "जर अनुसूचित जातीच्या विद्यार्थ्याचे कौटुंबिक उत्पन्न २.५ लाखांपेक्षा जास्त असेल तर?",
+      "Answer_EN": "SC students with family income exceeding Rs. 2.5 Lakhs are eligible for the State Government Tuition Fee & Exam Fee Concession (Freeship) scheme on MahaDBT.",
+      "Answer_MR": "२.५ लाखांपेक्षा जास्त उत्पन्न असल्यास विद्यार्थी महाडीबीटीवरील राज्य शासनाच्या शिक्षण शुल्क व परीक्षा शुल्क सवलत योजनेचा (फ्रीशिप) लाभ घेऊ शकतात.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "SJSA_Official_PostMatric_Scheme_Details.pdf (p. 3)"
+    }
+  ]
+}

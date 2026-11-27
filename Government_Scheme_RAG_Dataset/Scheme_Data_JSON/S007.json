@@ -1,0 +1,201 @@
+{
+  "scheme_id": "S007",
+  "scheme_name": {
+    "en": "Birsa Munda Krishi Kranti Yojana",
+    "mr": "बिरसा मुंडा कृषी क्रांती योजना"
+  },
+  "department": {
+    "en": "Tribal Development Department & Agriculture Department",
+    "mr": "आदिवासी विकास विभाग व कृषी विभाग"
+  },
+  "level": "State",
+  "category": "Agriculture",
+  "brief_description": {
+    "en": "Comprehensive irrigation assistance scheme for Scheduled Tribe (Adivasi) farmers providing financial subsidies up to Rs. 2.5 Lakh for new open irrigation wells, pumps, and modern micro-irrigation sets.",
+    "mr": "अनुसूचित जमाती (आदिवासी) शेतकऱ्यांसाठी नवीन विहीर खोदणे (रु. २.५० लाख), इनवेल बोअरिंग, सोलर/विद्युत पंप, ठिबक व तुषार सिंचनासाठी १००% पर्यंत अनुदान देणारी राज्य योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Scheduled Tribe (ST) farmers possessing 0.20 to 6.0 hectares of agricultural land with family income up to Rs. 1,50,000.",
+    "mr": "०.२० ते ६ हेक्टर शेती असणारे अनुसूचित जमातीचे आदिवासी शेतकरी (कौटुंबिक उत्पन्न रु. १.५ लाखांपर्यंत)."
+  },
+  "status": "Active",
+  "official_portal_url": "https://tribal.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Tribal_Development_Citizen_Charter_and_Rules.pdf (p. 3-8); Tribal_Development_Department_Portal_Details.pdf (p. 1-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S007_R01",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "==",
+      "Condition_Value_EN": "Scheduled Tribe (ST / Adivasi)",
+      "Condition_Value_MR": "अनुसूचित जमाती (ST / आदिवासी)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must belong to Scheduled Tribe (ST) category of Maharashtra.",
+      "Rule_Description_MR": "शेतकरी महाराष्ट्र राज्यातील अनुसूचित जमाती (आदिवासी) प्रवर्गातील असणे आवश्यक आहे.",
+      "Source_Document": "Tribal_Development_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Rule_ID": "S007_R02",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 1,50,000 per annum",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. १,५०,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Total family annual income must not exceed Rs. 1,50,000.",
+      "Rule_Description_MR": "कुटुंबाचे वार्षिक उत्पन्न रु. १,५०,००० पेक्षा जास्त नसावे.",
+      "Source_Document": "Tribal_Development_Department_Portal_Details.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S007_R03",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Condition_Type": "Landholding",
+      "Field_Name": "land_area_hectares",
+      "Operator": "between",
+      "Condition_Value_EN": "0.20 Hectare to 6.0 Hectares",
+      "Condition_Value_MR": "किमान ०.२० हेक्टर ते कमाल ६.०० हेक्टर",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Must possess cultivable land between 0.20 to 6.0 hectares (individual or joint tribal title).",
+      "Rule_Description_MR": "शेतकऱ्याकडे ०.२० ते ६ हेक्टरपर्यंत शेतजमीन असणे आवश्यक आहे.",
+      "Source_Document": "Tribal_Development_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 5"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S007_B01",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Benefit_Type": "Subsidy",
+      "Benefit_Description_EN": "Subsidy up to Rs. 2,50,000 for new open irrigation well and package subsidies for pumps and micro-irrigation for ST farmers.",
+      "Benefit_Description_MR": "नवीन विहिरीसाठी रु. २,५०,००० पर्यंत अनुदान, तसेच जुनी विहीर दुरुस्ती, कृषिपंप व ठिबक/तुषार सिंचनासाठी १००% पर्यंत अनुदान.",
+      "Amount_Value": "Up to 250000",
+      "Currency": "INR",
+      "Frequency": "One-time (in installments)",
+      "Duration": "Project completion period",
+      "Conditions_EN": "ST farmer; GSDA groundwater feasibility report; landholding 0.20 to 6.0 ha.",
+      "Conditions_MR": "अनुसूचित जमातीतील शेतकरी; भूजल सर्वेक्षण उपलब्धता अहवाल बंधनकारक.",
+      "Maximum_Limit": "Rs. 2,50,000 for New Well",
+      "Source_Document": "Tribal_Development_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 6"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S007_D01",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Document_Name_EN": "Scheduled Tribe (ST) Certificate",
+      "Document_Name_MR": "अनुसूचित जमाती (ST) दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Tribal community verification",
+      "Condition_Under_Which_Required_MR": "आदिवासी प्रवर्ग पडताळणी",
+      "Issuing_Authority_EN": "Sub-Divisional Magistrate",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी",
+      "Document_Description_Notes": "Valid ST certificate.",
+      "Source_Document": "Tribal_Development_Citizen_Charter_and_Rules.pdf",
+      "Source_Page_Reference": "p. 7"
+    },
+    {
+      "Doc_Checklist_ID": "S007_D02",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Document_Name_EN": "7/12 & 8A Land Extract with Crop Inspection (Pik Pahani)",
+      "Document_Name_MR": "७/१२ व ८-अ उतारा (पीकपाहणी नोंद)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Land holding between 0.20 to 6.0 Ha",
+      "Condition_Under_Which_Required_MR": "जमीन धारणा सिद्ध करण्यासाठी",
+      "Issuing_Authority_EN": "Talathi",
+      "Issuing_Authority_MR": "तलाठी",
+      "Document_Description_Notes": "Latest land ownership record.",
+      "Source_Document": "Tribal_Development_Department_Portal_Details.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S007_APP",
+    "Scheme_ID": "S007",
+    "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+    "Application_Mode": "Online",
+    "Application_Portal_Name": "MahaDBT Farmer Portal",
+    "Application_Portal_URL": "https://mahadbt.maharashtra.gov.in/Farmer/Login/Login",
+    "Application_Steps_EN": "1. Access MahaDBT Farmer Portal and apply under Tribal Sub-Plan (Birsa Munda Krishi Kranti).\n2. Select required components (New Well, solar pump, micro-irrigation).\n3. Upload ST certificate, 7/12 land extract, income certificate, and GSDA groundwater survey report.\n4. Application scrutinized by Project Officer (ITDP) and Taluka Agriculture Officer.\n5. Pre-sanction inspection -> Stage-wise construction -> Geo-tagged verification -> DBT subsidy transfer.",
+    "Application_Steps_MR": "१. महाडीबीटी शेतकरी पोर्टलवर आदिवासी उपयोजनेअंतर्गत 'बिरसा मुंडा कृषी क्रांती योजना' निवडा.\n२. आवश्यक घटक निवडून एसटी दाखला, ७/१२, उत्पन्न व भूजल अहवाल अपलोड करा.\n३. तालुका कृषी अधिकारी व प्रकल्प अधिकारी (ITDP) यांच्याकडून अर्जाची छाननी होते.\n४. पूर्वसंमतीनंतर विहिरीचे काम सुरू करावे; जिओ-टॅगिंग व पाहणीनंतर अनुदानाचे हप्ते बँक खात्यात मिळतात.",
+    "Required_Forms": "MahaDBT Online Application",
+    "Application_Fee": "Rs. 23.60 on MahaDBT",
+    "Application_Deadline": "Open as per Agriculture Department notification",
+    "Renewal_Process_EN": "One-time major irrigation asset creation.",
+    "Renewal_Process_MR": "एकदाच लाभ अनुज्ञेय असतो.",
+    "Responsible_Officer_Department": "Project Officer (ITDP) & Taluka Agriculture Officer",
+    "Source_Document": "Tribal_Development_Citizen_Charter_and_Rules.pdf",
+    "Source_Page_Reference": "p. 7-8"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S007_Q01",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Question_EN": "Who is eligible to apply for Birsa Munda Krishi Kranti Yojana?",
+      "Question_MR": "बिरसा मुंडा कृषी क्रांती योजनेसाठी कोण अर्ज करू शकते?",
+      "Answer_EN": "Scheduled Tribe (ST / Adivasi) farmers in Maharashtra owning 0.20 to 6.0 hectares of agricultural land with annual income up to Rs. 1.5 Lakhs.",
+      "Answer_MR": "महाराष्ट्रातील अनुसूचित जमातीचे (आदिवासी) शेतकरी ज्यांच्याकडे ०.२० ते ६ हेक्टर जमीन आहे आणि वार्षिक उत्पन्न रु. १.५ लाखांपर्यंत आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Tribal_Development_Citizen_Charter_and_Rules.pdf (p. 4)"
+    },
+    {
+      "FAQ_ID": "S007_Q02",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Question_EN": "What irrigation assets can be subsidized under this scheme?",
+      "Question_MR": "या योजनेअंतर्गत कोणत्या सिंचन बाबींसाठी अनुदान मिळते?",
+      "Answer_EN": "New open well (up to Rs. 2.5 Lakhs), old well repair (up to Rs. 50,000), in-well bore, farm pond plastic lining, electric/solar pump set, drip and sprinkler irrigation.",
+      "Answer_MR": "नवीन विहीर (रु. २.५ लाख), जुनी विहीर दुरुस्ती (रु. ५०,०००), इनवेल बोअरिंग, शेततळे अस्तरीकरण, सोलर/विद्युत पंप व ठिबक/तुषार सिंचन संच.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Tribal_Development_Citizen_Charter_and_Rules.pdf (p. 6)"
+    },
+    {
+      "FAQ_ID": "S007_Q03",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Question_EN": "Where should tribal farmers apply for this scheme?",
+      "Question_MR": "आदिवासी शेतकऱ्यांनी या योजनेसाठी अर्ज कोठे करावा?",
+      "Answer_EN": "Applications must be submitted online on the MahaDBT Farmer Portal (mahadbt.maharashtra.gov.in) under Tribal Sub-Plan.",
+      "Answer_MR": "महाडीबीटी शेतकरी पोर्टलवर (mahadbt.maharashtra.gov.in) जाऊन आदिवासी उपयोजनेअंतर्गत ऑनलाइन अर्ज करावा लागतो.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Tribal_Development_Department_Portal_Details.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S007_Q04",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Question_EN": "Is a Groundwater Survey (GSDA) report necessary before starting well construction?",
+      "Question_MR": "विहीर खोदकाम सुरू करण्यापूर्वी भूजल सर्वेक्षण (GSDA) अहवाल आवश्यक आहे का?",
+      "Answer_EN": "Yes, a feasibility report from the Groundwater Surveys and Development Agency (GSDA) certifying groundwater availability is mandatory prior to technical sanction.",
+      "Answer_MR": "होय, भूजल सर्वेक्षण व विकास यंत्रणेचा (GSDA) पाणी उपलब्ध असल्याचा भूजल उपलब्धता अहवाल प्रशासकीय मान्यतेपूर्वी आवश्यक असतो.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "Tribal_Development_Citizen_Charter_and_Rules.pdf (p. 5)"
+    },
+    {
+      "FAQ_ID": "S007_Q05",
+      "Scheme_ID": "S007",
+      "Scheme_Name": "Birsa Munda Krishi Kranti Yojana",
+      "Question_EN": "Can a tribal farmer apply for solar pump or drip irrigation if they already have an existing well?",
+      "Question_MR": "शेतकऱ्याकडे आधीच विहीर असल्यास सोलर पंप किंवा ठिबक सिंचनासाठी अर्ज करता येतो का?",
+      "Answer_EN": "Yes. While a new well subsidy requires having no functional well, existing well owners can apply for old well repair, electric/solar pumps, and micro-irrigation components.",
+      "Answer_MR": "होय. नवीन विहिरीसाठी आधी विहीर नसावी लागते, मात्र जुनी विहीर असल्यास दुरुस्ती, कृषिपंप व ठिबक/तुषार सिंचनाचा स्वतंत्र लाभ घेता येतो.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Tribal_Development_Department_Portal_Details.pdf (p. 3)"
+    }
+  ]
+}

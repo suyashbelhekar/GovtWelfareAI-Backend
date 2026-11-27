@@ -1,0 +1,201 @@
+{
+  "scheme_id": "S018",
+  "scheme_name": {
+    "en": "Shabari Awas Gharkul Yojana",
+    "mr": "शबरी आदिवासी घरकुल योजना"
+  },
+  "department": {
+    "en": "Tribal Development Department, Maharashtra",
+    "mr": "आदिवासी विकास विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Housing and Social Welfare",
+  "brief_description": {
+    "en": "Special housing scheme providing financial grants to houseless Scheduled Tribe (Adivasi) families in rural, tribal, and hilly/forest areas to construct permanent pucca houses of 269 sq. ft.",
+    "mr": "अनुसूचित जमातीतील (आदिवासी) बेघर, झोपडीत किंवा तात्पुरत्या कच्च्या निवार्यात राहणाऱ्या कुटुंबांना हक्काचे पक्के घरकुल बांधण्यासाठी आर्थिक अनुदान देणारी योजना (ग्रामीण रु. १.२० ते १.३० लाख, नागरी रु. २.५० लाख)."
+  },
+  "target_beneficiaries": {
+    "en": "Scheduled Tribe (ST) families lacking a permanent pucca house and having residential plot / FRA forest rights title.",
+    "mr": "स्वतःचे पक्के घर नसणारे व घरासाठी जागा असणारे अनुसूचित जमातीचे (आदिवासी) लाभार्थी."
+  },
+  "status": "Active",
+  "official_portal_url": "https://tribal.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Shabari_Awas_Government_Resolution_06-01-2017.pdf (p. 1-3); Shabari_Awas_Official_Government_Resolution_30-07-2018.pdf (p. 1); Tribal_Development_Department_Portal.pdf (p. 1-3)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S018_R01",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Condition_Type": "Caste_Category",
+      "Field_Name": "caste_category",
+      "Operator": "==",
+      "Condition_Value_EN": "Scheduled Tribe (ST / Adivasi)",
+      "Condition_Value_MR": "अनुसूचित जमाती (ST / आदिवासी)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must belong to Scheduled Tribe (ST) category of Maharashtra.",
+      "Rule_Description_MR": "लाभार्थी महाराष्ट्र राज्यातील अनुसूचित जमाती (आदिवासी) प्रवर्गातील असावा.",
+      "Source_Document": "Shabari_Awas_Government_Resolution_06-01-2017.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S018_R02",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rural: <= Rs. 1,00,000; Urban: <= Rs. 3,00,000",
+      "Condition_Value_MR": "ग्रामीण: रु. १,००,००० पर्यंत; नागरी: रु. ३,००,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income ceiling is Rs. 1,00,000 for rural areas and Rs. 3,00,000 for urban areas.",
+      "Rule_Description_MR": "कुटुंबाचे वार्षिक उत्पन्न ग्रामीण भागात रु. १ लाखांच्या आत असावे.",
+      "Source_Document": "Tribal_Development_Department_Portal.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S018_R03",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Condition_Type": "Land_Possession",
+      "Field_Name": "land_or_forest_rights_patta",
+      "Operator": "==",
+      "Condition_Value_EN": "Own Plot or Forest Rights Act (FRA 2006) Title",
+      "Condition_Value_MR": "स्वतःची जागा किंवा वनहक्क कायद्यांतर्गत मिळालेला निवासी पट्टा",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Beneficiary must possess own plot, gram panchayat residential site, or individual title under Forest Rights Act (FRA 2006).",
+      "Rule_Description_MR": "बांधकामासाठी स्वतःची जागा किंवा वनहक्क पट्टा असणे बंधनकारक आहे.",
+      "Source_Document": "Shabari_Awas_Official_Government_Resolution_30-07-2018.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S018_B01",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Benefit_Type": "Housing Grant Subsidy",
+      "Benefit_Description_EN": "Financial grant for rural ST house construction: Rs. 1,20,000 (general plain areas) to Rs. 1,30,000 (hilly/tribal areas) + MGNREGA wages + Rs. 12,000 toilet grant (~Rs. 1,56,000 total); Urban grant Rs. 2,50,000.",
+      "Benefit_Description_MR": "आदिवासी घरकुल अनुदान: ग्रामीण भागात रु. १.२० ते १.३० लाख + मनरेगा + शौचालय अनुदान (एकूण रु. १,५६,०००); नागरी भागात रु. २.५० लाख.",
+      "Amount_Value": "156000 to 250000",
+      "Currency": "INR",
+      "Frequency": "Four Stage-wise Installments",
+      "Duration": "Construction period",
+      "Conditions_EN": "269 sq. ft. minimum pucca house construction; geo-tagged stage monitoring.",
+      "Conditions_MR": "२६९ चौ.फूट पक्के बांधकाम व टप्प्याटप्प्याने जिओ-टॅगिंग.",
+      "Maximum_Limit": "Rs. 2,50,000",
+      "Source_Document": "Shabari_Awas_Government_Resolution_06-01-2017.pdf",
+      "Source_Page_Reference": "p. 2-3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S018_D01",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Document_Name_EN": "Scheduled Tribe (ST) Caste Certificate & Validity",
+      "Document_Name_MR": "अनुसूचित जमाती (ST) जात प्रमाणपत्र व वैधता",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Tribal community verification",
+      "Condition_Under_Which_Required_MR": "आदिवासी प्रवर्ग पडताळणी",
+      "Issuing_Authority_EN": "Competent Authority & Tribal Scrutiny Committee",
+      "Issuing_Authority_MR": "उपविभागीय अधिकारी / जात पडताळणी समिती",
+      "Document_Description_Notes": "Scheduled Tribe certification.",
+      "Source_Document": "Shabari_Awas_Government_Resolution_06-01-2017.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S018_D02",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Document_Name_EN": "Land Title Document / Forest Rights Act (FRA) Patta",
+      "Document_Name_MR": "जागेचा पुरावा / वनहक्क पट्टा (FRA 2006)",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of authorized site for construction",
+      "Condition_Under_Which_Required_MR": "बांधकामासाठी जागा उपलब्ध असल्याचा पुरावा",
+      "Issuing_Authority_EN": "District Level FRA Committee / Gram Sabha / Talathi",
+      "Issuing_Authority_MR": "जिल्हा वनहक्क समिती / ग्रामसभा",
+      "Document_Description_Notes": "Revenue land document or individual forest right title.",
+      "Source_Document": "Shabari_Awas_Official_Government_Resolution_30-07-2018.pdf",
+      "Source_Page_Reference": "p. 1"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S018_APP",
+    "Scheme_ID": "S018",
+    "Scheme_Name": "Shabari Awas Gharkul Yojana",
+    "Application_Mode": "Gram Sabha / ITDP Office",
+    "Application_Portal_Name": "MahaAwaas / Tribal Development Department",
+    "Application_Portal_URL": "https://tribal.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Tribal applicant submits application to local Gram Panchayat or Project Officer, Integrated Tribal Development Project (ITDP).\n2. Attach ST caste certificate, land/FRA title, income certificate, and residence proof.\n3. Gram Sabha verifies houselessness and passes resolution.\n4. ITDP Project Officer compiles district tribal list and obtains sanction from District Committee.\n5. Subsidy installments released in 4 stages via DBT through AwaasSoft portal upon stage-wise geo-tagged inspection.",
+    "Application_Steps_MR": "१. आदिवासी लाभार्थ्याने ग्रामपंचायतीत अथवा एकात्मिक आदिवासी विकास प्रकल्प कार्यालयात (ITDP) अर्ज करावा.\n२. एसटी जात प्रमाणपत्र, वनहक्क पट्टा/जागेचा दाखला, उत्पन्न दाखला व वास्तव्याचा पुरावा जोडावा.\n३. ग्रामसभेत पडताळणीनंतर ठराव मंजूर केला जातो.\n४. प्रकल्प अधिकारी (ITDP) व जिल्हा समितीच्या मान्यतेनंतर घरकुल मंजूर होते.\n५. टप्प्याटप्प्याने जिओ-टॅगिंग करून ४ हप्त्यांमध्ये अनुदान थेट बँक खात्यात जमा होते.",
+    "Required_Forms": "Shabari Awas Application Form & Forest Rights Undertaking",
+    "Application_Fee": "Free (No fee)",
+    "Application_Deadline": "Continuous enrollment via Gram Sabha annual lists",
+    "Renewal_Process_EN": "Not applicable (One-time asset creation).",
+    "Renewal_Process_MR": "लागू नाही (एकवेळ कायमस्वरूपी घरकुल).",
+    "Responsible_Officer_Department": "Project Officer (ITDP) & CEO Zilla Parishad",
+    "Source_Document": "Shabari_Awas_Government_Resolution_06-01-2017.pdf",
+    "Source_Page_Reference": "p. 3"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S018_Q01",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Question_EN": "Who is eligible for Shabari Awas Gharkul Yojana?",
+      "Question_MR": "शबरी आवास घरकुल योजनेसाठी कोण पात्र आहे?",
+      "Answer_EN": "Scheduled Tribe (ST / Adivasi) families residing in Maharashtra who are houseless or living in temporary kutcha huts, possessing own plot or Forest Rights Act (FRA) patta.",
+      "Answer_MR": "महाराष्ट्रातील अनुसूचित जमातीचे (आदिवासी) बेघर अथवा कच्च्या झोपडीत राहणारे नागरिक ज्यांच्याकडे स्वतःची जागा किंवा वनहक्क पट्टा उपलब्ध आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Shabari_Awas_Government_Resolution_06-01-2017.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S018_Q02",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Question_EN": "Can tribal families with Forest Rights Act (FRA) patta build a house under this scheme?",
+      "Question_MR": "वनहक्क कायद्यांतर्गत (FRA) पट्टा मिळालेले आदिवासी कुटुंब या योजनेतून घर बांधू शकते का?",
+      "Answer_EN": "Yes, an individual residential title / patta granted under the Forest Rights Act (FRA 2006) is fully recognized as valid land ownership for Shabari Awas construction.",
+      "Answer_MR": "होय, वनहक्क कायद्यांतर्गत (FRA 2006) मिळालेला निवासी पट्टा घरकुल बांधकामासाठी वैध जागा मालकी पुरावा म्हणून ग्राह्य धरला जातो.",
+      "Topic_Category": "Documents",
+      "Source_Reference": "Shabari_Awas_Official_Government_Resolution_30-07-2018.pdf (p. 1)"
+    },
+    {
+      "FAQ_ID": "S018_Q03",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Question_EN": "What is the financial grant for rural and hilly areas under Shabari Awas?",
+      "Question_MR": "शबरी आवास अंतर्गत ग्रामीण व डोंगराळ भागासाठी किती घरकुल अनुदान मिळते?",
+      "Answer_EN": "Rs. 1,20,000 for general plain areas and Rs. 1,30,000 for hilly/scheduled tribal areas, plus 90 days MGNREGA wages and Rs. 12,000 toilet grant (~Rs. 1,56,000 to Rs. 1,66,000 total).",
+      "Answer_MR": "सर्वसाधारण ग्रामीण भागात रु. १,२०,००० व नक्षलग्रस्त/डोंगराळ भागात रु. १,३०,०००; अधिक मनरेगा मजुरी व शौचालय अनुदान (एकूण सुमारे रु. १,५६,००० ते १,६६,०००).",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Shabari_Awas_Government_Resolution_06-01-2017.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S018_Q04",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Question_EN": "How are tribal beneficiaries selected for Shabari Awas?",
+      "Question_MR": "शबरी आवाससाठी आदिवासी लाभार्थ्यांची निवड कशी केली जाते?",
+      "Answer_EN": "Selection is conducted transparently through Gram Sabha resolutions in tribal habitations and forwarded via ITDP Project Offices for administrative approval.",
+      "Answer_MR": "स्थानिक ग्रामसभेत ठराव मंजूर करून बेघर आदिवासींची प्रतीक्षा यादी तयार होते व प्रकल्प अधिकारी (ITDP) यांच्या मान्यतेने मंजुरी दिली जाते.",
+      "Topic_Category": "Application",
+      "Source_Reference": "Tribal_Development_Department_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S018_Q05",
+      "Scheme_ID": "S018",
+      "Scheme_Name": "Shabari Awas Gharkul Yojana",
+      "Question_EN": "What is the family income limit for Shabari Awas in rural areas?",
+      "Question_MR": "ग्रामीण भागातील आदिवासींसाठी कौटुंबिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "The annual family income must not exceed Rs. 1,00,000 per annum for rural tribal households.",
+      "Answer_MR": "ग्रामीण भागासाठी वार्षिक कौटुंबिक उत्पन्न रु. १,००,००० च्या मर्यादेत असावे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Tribal_Development_Department_Portal.pdf (p. 2)"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "scheme_id": "S016",
+  "scheme_name": {
+    "en": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+    "mr": "दिव्यांग विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती व शिक्षण शुल्क माफी योजना"
+  },
+  "department": {
+    "en": "Social Justice and Special Assistance / Divyang Welfare Department",
+    "mr": "दिव्यांग कल्याण विभाग व सामाजिक न्याय विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Disability Welfare & Education",
+  "brief_description": {
+    "en": "Special post-matric educational scheme providing full tuition/examination fee waiver and monthly maintenance allowances, reader allowances, and escort allowances to students with minimum 40% certified disability.",
+    "mr": "किमान ४०% दिव्यांगत्व असणाऱ्या विद्यार्थ्यांना इयत्ता ११ वी, १२ वी, पदविका, पदवी व उच्च शिक्षणासाठी १००% शिक्षण व परीक्षा शुल्क सवलत, मासिक निर्वाह भत्ता आणि वाचक भत्ता देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Students with 40% or more certified permanent disability pursuing recognized post-matriculation courses in Maharashtra.",
+    "mr": "सक्षम प्राधिकरणाचे किमान ४०% अपंगत्व प्रमाणपत्र असणारे आणि दहावीनंतरचे उच्च शिक्षण घेणारे दिव्यांग विद्यार्थी."
+  },
+  "status": "Active",
+  "official_portal_url": "https://mahadbt.maharashtra.gov.in/SchemeData/SchemeData?str=E9DDFA703C38E51AC1F22216FD40CEB4",
+  "verification_date": "2026-11-21",
+  "data_source_document": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf (p. 14-20); MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf (p. 1-5)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S016_R01",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Condition_Type": "Disability",
+      "Field_Name": "disability_percentage",
+      "Operator": ">=",
+      "Condition_Value_EN": "40% Permanent Disability",
+      "Condition_Value_MR": "किमान ४०% कायमस्वरूपी दिव्यांगत्व",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Student must have a minimum of 40% certified permanent physical, sensory, or intellectual disability.",
+      "Rule_Description_MR": "जिल्हा शल्यचिकित्सक / सक्षम वैद्यकीय प्राधिकरणाने प्रमाणित केलेले किमान ४०% अपंगत्व असणे आवश्यक आहे.",
+      "Source_Document": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf",
+      "Source_Page_Reference": "p. 15"
+    },
+    {
+      "Rule_ID": "S016_R02",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Condition_Type": "Residency",
+      "Field_Name": "domicile",
+      "Operator": "==",
+      "Condition_Value_EN": "Maharashtra Resident",
+      "Condition_Value_MR": "महाराष्ट्राचा रहिवासी (अधिवास)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Applicant must be a bonafide resident and domicile of Maharashtra State.",
+      "Rule_Description_MR": "विद्यार्थी महाराष्ट्र राज्याचा रहिवासी असणे आवश्यक आहे.",
+      "Source_Document": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S016_R03",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Condition_Type": "Academic",
+      "Field_Name": "course_level",
+      "Operator": ">=",
+      "Condition_Value_EN": "Post-Matriculation recognized course",
+      "Condition_Value_MR": "इयत्ता १० वी नंतरचे उच्च शिक्षण",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Enrolled in recognized post-matric education (Jr college, ITI, Polytechnic, Degree, Master's, Ph.D.).",
+      "Rule_Description_MR": "मान्यताप्राप्त कनिष्ठ महाविद्यालय, पदवी किंवा व्यावसायिक अभ्यासक्रमात नियमित प्रवेशित असावा.",
+      "Source_Document": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S016_B01",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Benefit_Type": "Fee Concession & Maintenance Allowance",
+      "Benefit_Description_EN": "100% Tuition Fee and Exam Fee reimbursement plus monthly maintenance allowance (Rs. 400 to Rs. 1,200/month), Reader allowance for blind students, Escort allowance for severe orthopedically handicapped.",
+      "Benefit_Description_MR": "१००% शिक्षण व परीक्षा शुल्क प्रतिपूर्ती, मासिक निर्वाह भत्ता (रु. ४०० ते १,२००), अंध विद्यार्थ्यांसाठी वाचक भत्ता व गंभीर अपंगांसाठी मदतनीस भत्ता.",
+      "Amount_Value": "Full fee waiver + Rs. 4,000 - 12,000 allowance/year",
+      "Currency": "INR",
+      "Frequency": "Annual / Monthly allowance",
+      "Duration": "Full course duration",
+      "Conditions_EN": "40%+ certified disability, regular post-matric attendance.",
+      "Conditions_MR": "४०% अपंगत्व प्रमाणपत्र, नियमित शिक्षण व उपस्थिती.",
+      "Maximum_Limit": "Approved fee + standard allowances",
+      "Source_Document": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf",
+      "Source_Page_Reference": "p. 16"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S016_D01",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Document_Name_EN": "Unique Disability ID (UDID) Card or 40%+ Medical Disability Certificate",
+      "Document_Name_MR": "युडीआयडी (UDID) कार्ड किंवा ४०% अपंगत्व वैद्यकीय प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of eligible benchmark disability",
+      "Condition_Under_Which_Required_MR": "दिव्यांगत्व सिद्ध करण्यासाठी",
+      "Issuing_Authority_EN": "District Civil Surgeon / Competent Medical Board",
+      "Issuing_Authority_MR": "जिल्हा शल्यचिकित्सक / वैद्यकीय मंडळ",
+      "Document_Description_Notes": "Valid UDID card or permanent disability certificate.",
+      "Source_Document": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf",
+      "Source_Page_Reference": "p. 17"
+    },
+    {
+      "Doc_Checklist_ID": "S016_D02",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Document_Name_EN": "Maharashtra Domicile Certificate",
+      "Document_Name_MR": "महाराष्ट्र अधिवास प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Residency proof",
+      "Condition_Under_Which_Required_MR": "महाराष्ट्र रहिवासी पुरावा",
+      "Issuing_Authority_EN": "Tahsildar / SDO",
+      "Issuing_Authority_MR": "तहसीलदार",
+      "Document_Description_Notes": "Proof of domicile.",
+      "Source_Document": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Doc_Checklist_ID": "S016_D03",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Document_Name_EN": "College Admission Fee Receipt & Previous Marksheet",
+      "Document_Name_MR": "महाविद्यालयीन प्रवेश शुल्क पावती व गुणपत्रिका",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of enrollment and passing",
+      "Condition_Under_Which_Required_MR": "शिक्षणाचा पुरावा",
+      "Issuing_Authority_EN": "College Principal",
+      "Issuing_Authority_MR": "महाविद्यालयीन प्राचार्य",
+      "Document_Description_Notes": "Admission proof for the academic session.",
+      "Source_Document": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S016_APP",
+    "Scheme_ID": "S016",
+    "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+    "Application_Mode": "Online",
+    "Application_Portal_Name": "MahaDBT Portal",
+    "Application_Portal_URL": "https://mahadbt.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Student registers on MahaDBT portal with Aadhaar.\n2. Navigate to Social Justice and Special Assistance / Divyang Kalyan Department.\n3. Select Scholarship to the Persons with Disabilities (Post-Matric).\n4. Upload UDID card / 40%+ disability certificate, domicile certificate, previous marksheet, and admission fee receipt.\n5. Scrutinized by College, District Assistant Commissioner Social Welfare, and fees/allowances credited via DBT.",
+    "Application_Steps_MR": "१. महाडीबीटी पोर्टलवर आधार नोंदणी करा.\n२. दिव्यांग कल्याण / सामाजिक न्याय विभागांतर्गत 'अपंग विद्यार्थ्यांसाठी मॅट्रिकोत्तर शिष्यवृत्ती' निवडा.\n३. युडीआयडी (UDID) कार्ड/अपंगत्व प्रमाणपत्र, अधिवास दाखला, गुणपत्रिका व कॉलेज शुल्क पावती अपलोड करा.\n४. महाविद्यालय व जिल्हा समाजकल्याण अधिकाऱ्यांच्या तपासणीनंतर शुल्क सवलत व निर्वाह भत्ता बँक खात्यात जमा होतो.",
+    "Required_Forms": "MahaDBT Online Divyang Scholarship Form",
+    "Application_Fee": "Free",
+    "Application_Deadline": "As per academic year schedule published on MahaDBT",
+    "Renewal_Process_EN": "Annual renewal on MahaDBT upon passing previous examination.",
+    "Renewal_Process_MR": "मागील परीक्षेत उत्तीर्ण झाल्यावर पुढील वर्षासाठी महाडीबीटीवर नूतनीकरण (Renewal) करणे.",
+    "Responsible_Officer_Department": "Commissioner for Persons with Disabilities (Divyang Commissionerate), Maharashtra & District Assistant Commissioner",
+    "Source_Document": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf",
+    "Source_Page_Reference": "p. 18-20"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S016_Q01",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Question_EN": "What is the minimum disability percentage required for Divyang Post-Matric Scholarship?",
+      "Question_MR": "दिव्यांग शिष्यवृत्तीसाठी किमान किती टक्के अपंगत्व असणे आवश्यक आहे?",
+      "Answer_EN": "A minimum of 40% certified permanent disability certified by the District Civil Surgeon or Competent Medical Authority (or valid UDID card) is required.",
+      "Answer_MR": "सक्षम वैद्यकीय मंडळ किंवा जिल्हा शल्यचिकित्सक यांनी प्रमाणित केलेले किमान ४०% कायमस्वरूपी अपंगत्व (किंवा वैध UDID कार्ड) असणे अनिवार्य आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf (p. 15)"
+    },
+    {
+      "FAQ_ID": "S016_Q02",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Question_EN": "What benefits are provided to disabled students?",
+      "Question_MR": "दिव्यांग विद्यार्थ्यांना या योजनेतून कोणते लाभ मिळतात?",
+      "Answer_EN": "100% tuition and examination fee concession, monthly maintenance allowance (Rs. 400 to Rs. 1,200/month based on hosteller/day-scholar status), reader allowance for blind students, and escort allowance for severely disabled students.",
+      "Answer_MR": "१००% शिक्षण व परीक्षा शुल्क माफी, अभ्यासक्रमानुसार मासिक निर्वाह भत्ता (रु. ४०० ते १,२००), अंध विद्यार्थ्यांसाठी वाचक भत्ता व गंभीर अपंगांसाठी मदतनीस भत्ता.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S016_Q03",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Question_EN": "Where should disabled students apply for this scholarship?",
+      "Question_MR": "दिव्यांग विद्यार्थ्यांनी या शिष्यवृत्तीसाठी कोठे अर्ज करावा?",
+      "Answer_EN": "Applications must be submitted online on the official MahaDBT portal (mahadbt.maharashtra.gov.in) under the Social Justice / Divyang Kalyan Department.",
+      "Answer_MR": "अधिकृत महाडीबीटी पोर्टलवर (mahadbt.maharashtra.gov.in) जाऊन दिव्यांग कल्याण / सामाजिक न्याय विभागांतर्गत ऑनलाइन अर्ज करावा.",
+      "Topic_Category": "Application",
+      "Source_Reference": "MahaDBT_Divyang_PostMatric_Scholarship_Specification.pdf (p. 4)"
+    },
+    {
+      "FAQ_ID": "S016_Q04",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Question_EN": "Is reader allowance available for visually impaired students?",
+      "Question_MR": "दृष्टिहीन (अंध) विद्यार्थ्यांसाठी वाचक भत्ता मिळतो का?",
+      "Answer_EN": "Yes, visually impaired students receive an additional Reader Allowance (Rs. 100 to Rs. 200 per month) to assist with exam study.",
+      "Answer_MR": "होय, दृष्टिहीन विद्यार्थ्यांना अभ्यासात मदत करण्यासाठी मासिक वाचक भत्ता (Reader Allowance) स्वतंत्रपणे दिला जातो.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf (p. 16)"
+    },
+    {
+      "FAQ_ID": "S016_Q05",
+      "Scheme_ID": "S016",
+      "Scheme_Name": "Post-Matric Scholarship and Education Fee Concession for Persons with Disabilities (Divyang)",
+      "Question_EN": "Is there any restrictive caste requirement for this Divyang scholarship?",
+      "Question_MR": "या दिव्यांग शिष्यवृत्तीसाठी विशिष्ट जातीची अट आहे का?",
+      "Answer_EN": "No. The scheme is open to disabled students across all castes and social categories pursuing post-matric studies.",
+      "Answer_MR": "नाही. सर्व प्रवर्गातील (खुला, ओबीसी, एससी, एसटी) किमान ४०% अपंगत्व असणारे विद्यार्थी या योजनेसाठी पात्र आहेत.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Social_Justice_Divyang_Welfare_Citizen_Charter.pdf (p. 15)"
+    }
+  ]
+}

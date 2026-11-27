@@ -1,0 +1,218 @@
+{
+  "scheme_id": "S010",
+  "scheme_name": {
+    "en": "Majhi Kanya Bhagyashree Yojana",
+    "mr": "माझी कन्या भाग्यश्री योजना"
+  },
+  "department": {
+    "en": "Women and Child Development Department, Maharashtra",
+    "mr": "महिला व बालविकास विभाग, महाराष्ट्र शासन"
+  },
+  "level": "State",
+  "category": "Women and Child Welfare",
+  "brief_description": {
+    "en": "State conditional cash transfer and fixed deposit scheme promoting girl child survival, education, and health, providing Rs. 50,000 for one girl child or Rs. 25,000 each for two girl children upon parental family planning.",
+    "mr": "मुलींचे प्रमाण वाढवणे, शिक्षण व आरोग्य सुधारण्यासाठी पालकांनी कुटुंब नियोजन शस्त्रक्रिया केल्यास एका मुलीच्या जन्मानंतर रु. ५०,००० किंवा दोन मुलींनंतर प्रत्येकी रु. २५,००० ची मुदत ठेव (FD) देणारी योजना."
+  },
+  "target_beneficiaries": {
+    "en": "Families having one or two girl children with annual family income up to Rs. 7,50,000 where parents undergo family planning operation.",
+    "mr": "एका किंवा दोन मुलींवर कुटुंब नियोजन शस्त्रक्रिया करणारे कुटुंब (वार्षिक उत्पन्न रु. ७.५ लाखांपर्यंत)."
+  },
+  "status": "Active",
+  "official_portal_url": "https://womenchild.maharashtra.gov.in",
+  "verification_date": "2026-11-21",
+  "data_source_document": "WCD_Department_Official_Portal.pdf (p. 2-4); Aaple_Sarkar_Services_Portal_Overview.pdf (p. 2)",
+  "eligibility_rules": [
+    {
+      "Rule_ID": "S010_R01",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Condition_Type": "Family_Structure",
+      "Field_Name": "girl_children_count",
+      "Operator": "in",
+      "Condition_Value_EN": "1 or 2 Girl Children Only",
+      "Condition_Value_MR": "१ किंवा २ मुली असणारे कुटुंब",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Family must have either one girl child or two girl children.",
+      "Rule_Description_MR": "कुटुंबामध्ये एक किंवा दोन मुली असाव्यात.",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 2"
+    },
+    {
+      "Rule_ID": "S010_R02",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Condition_Type": "Condition_Sterilization",
+      "Field_Name": "sterilization_period",
+      "Operator": "<=",
+      "Condition_Value_EN": "Sterilization within 1 yr (1 girl) or 6 months (2 girls)",
+      "Condition_Value_MR": "कुटुंब नियोजन शस्त्रक्रिया (१ मुलगी असल्यास १ वर्षात; २ मुली असल्यास ६ महिन्यात)",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Father or mother must undergo family planning surgery within 1 year of birth of first girl, or within 6 months of birth of second girl.",
+      "Rule_Description_MR": "पहिल्या मुलीच्या जन्मानंतर १ वर्षाच्या आत अथवा दुसऱ्या मुलीच्या जन्मानंतर ६ महिन्यांच्या आत पालकांनी कुटुंब नियोजन शस्त्रक्रिया करणे बंधनकारक आहे.",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Rule_ID": "S010_R03",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Condition_Type": "Income",
+      "Field_Name": "annual_income",
+      "Operator": "<=",
+      "Condition_Value_EN": "Rs. 7,50,000 per annum",
+      "Condition_Value_MR": "वार्षिक उत्पन्न रु. ७,५०,००० पर्यंत",
+      "Is_Mandatory": "Yes",
+      "Is_Exclusion_Rule": "No",
+      "Rule_Description_EN": "Annual family income must not exceed Rs. 7,50,000.",
+      "Rule_Description_MR": "कुटुंबाचे एकत्रित वार्षिक उत्पन्न रु. ७.५० लाखांपेक्षा जास्त नसावे.",
+      "Source_Document": "Aaple_Sarkar_Services_Portal_Overview.pdf",
+      "Source_Page_Reference": "p. 2"
+    }
+  ],
+  "benefits": [
+    {
+      "Benefit_ID": "S010_B01",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Benefit_Type": "Fixed Deposit / Grant",
+      "Benefit_Description_EN": "Rs. 50,000 deposited in bank in the name of the girl child when parents undergo sterilization after 1 girl child.",
+      "Benefit_Description_MR": "एका मुलीच्या जन्मानंतर पालकांनी नसबंदी केल्यास मुलीच्या नावे बँकेत रु. ५०,००० मुदत ठेव (FD).",
+      "Amount_Value": "50000",
+      "Currency": "INR",
+      "Frequency": "One-time Deposit",
+      "Duration": "Until age 18 maturity",
+      "Conditions_EN": "Sterilization within 1 year of birth; payout at age 18 provided girl is unmarried and passed 10th standard.",
+      "Conditions_MR": "जन्मानंतर १ वर्षात कुटुंब नियोजन; मुलगी १८ वर्षांची झाल्यावर व १० वी उत्तीर्ण असल्यास रक्कम मिळते.",
+      "Maximum_Limit": "Rs. 50,000 deposit + accrued interest",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 3"
+    },
+    {
+      "Benefit_ID": "S010_B02",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Benefit_Type": "Fixed Deposit / Grant",
+      "Benefit_Description_EN": "Rs. 25,000 deposited in the name of each girl child (total Rs. 50,000) when parents undergo sterilization after 2 girl children.",
+      "Benefit_Description_MR": "दोन मुलींनंतर पालकांनी नसबंदी केल्यास दोन्ही मुलींच्या नावे प्रत्येकी रु. २५,००० मुदत ठेव.",
+      "Amount_Value": "25000 each (Total 50000)",
+      "Currency": "INR",
+      "Frequency": "One-time Deposit",
+      "Duration": "Until age 18 maturity",
+      "Conditions_EN": "Sterilization within 6 months of 2nd birth; maturity payout at age 18.",
+      "Conditions_MR": "दुसऱ्या मुलीनंतर ६ महिन्यात नसबंदी; १८ व्या वर्षी रक्कम मिळते.",
+      "Maximum_Limit": "Rs. 25,000 each + interest",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 3"
+    }
+  ],
+  "document_checklist": [
+    {
+      "Doc_Checklist_ID": "S010_D01",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Document_Name_EN": "Birth Certificate of Girl Child",
+      "Document_Name_MR": "मुलीचा जन्म दाखला",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of birth and age",
+      "Condition_Under_Which_Required_MR": "जन्माची नोंद सिद्ध करण्यासाठी",
+      "Issuing_Authority_EN": "Gram Panchayat / Municipal Registrar of Births",
+      "Issuing_Authority_MR": "ग्रामपंचायत / नगरपालिका जन्म-मृत्यू निबंधक",
+      "Document_Description_Notes": "Official birth certificate.",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 4"
+    },
+    {
+      "Doc_Checklist_ID": "S010_D02",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Document_Name_EN": "Family Planning (Sterilization) Certificate",
+      "Document_Name_MR": "कुटुंब नियोजन (नसबंदी) प्रमाणपत्र",
+      "Is_Mandatory": "Mandatory",
+      "Condition_Under_Which_Required_EN": "Proof of parental sterilization",
+      "Condition_Under_Which_Required_MR": "पालकांच्या कुटुंब नियोजन शस्त्रक्रियेचा पुरावा",
+      "Issuing_Authority_EN": "Government Hospital / Civil Surgeon / Primary Health Centre",
+      "Issuing_Authority_MR": "शासकीय रुग्णालय / प्राथमिक आरोग्य केंद्र",
+      "Document_Description_Notes": "Proves operation performed within 1 year (1 girl) or 6 months (2 girls).",
+      "Source_Document": "WCD_Department_Official_Portal.pdf",
+      "Source_Page_Reference": "p. 4"
+    }
+  ],
+  "application_guidelines": {
+    "App_Guideline_ID": "S010_APP",
+    "Scheme_ID": "S010",
+    "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+    "Application_Mode": "Offline / Aaple Sarkar",
+    "Application_Portal_Name": "Child Development Project Office (CDPO) / Aaple Sarkar",
+    "Application_Portal_URL": "https://womenchild.maharashtra.gov.in",
+    "Application_Steps_EN": "1. Parents obtain application form from local Anganwadi worker or Child Development Project Officer (CDPO).\n2. Attach girl's birth certificate, sterilization certificate, income certificate, and residence proof.\n3. Submit form to CDPO / Gram Panchayat within prescribed time after family planning operation.\n4. Proposal approved by District Women and Child Development Officer (DWCDO).\n5. Fixed deposit receipt created in designated nationalized bank in the name of the girl child.",
+    "Application_Steps_MR": "१. स्थानिक अंगणवाडी सेविका किंवा बालविकास प्रकल्प अधिकारी (CDPO) यांच्याकडून अर्ज मिळवा.\n२. मुलीचा जन्म दाखला, नसबंदी दाखला, उत्पन्न दाखला व वास्तव्याचा पुरावा जोडा.\n३. कुटुंब नियोजन शस्त्रक्रियेनंतर विहित मुदतीत अर्ज बालविकास प्रकल्प अधिकाऱ्यांकडे सादर करा.\n४. जिल्हा महिला व बालविकास अधिकाऱ्यांच्या मान्यतेनंतर बँकेत मुलीच्या नावे मुदत ठेव पावती (FD) तयार केली जाते.",
+    "Required_Forms": "Majhi Kanya Bhagyashree Application Form & Medical Undertaking",
+    "Application_Fee": "Free",
+    "Application_Deadline": "Within 1 year (for 1 girl) or 6 months (for 2 girls) of delivery/surgery",
+    "Renewal_Process_EN": "Periodic health and education checkups by Anganwadi; payout released at age 18 upon submission of matriculation certificate.",
+    "Renewal_Process_MR": "मुलीचे शिक्षण चालू ठेवणे बंधनकारक; १८ वर्षे पूर्ण झाल्यावर १० वी उत्तीर्ण दाखला सादर करून रक्कम काढता येते.",
+    "Responsible_Officer_Department": "Child Development Project Officer (CDPO) & District Women & Child Development Officer",
+    "Source_Document": "WCD_Department_Official_Portal.pdf",
+    "Source_Page_Reference": "p. 4"
+  },
+  "frequently_asked_questions": [
+    {
+      "FAQ_ID": "S010_Q01",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Question_EN": "What is the financial grant under Majhi Kanya Bhagyashree Yojana?",
+      "Question_MR": "माझी कन्या भाग्यश्री योजनेअंतर्गत किती आर्थिक सहाय्य मिळते?",
+      "Answer_EN": "Government creates a Fixed Deposit of Rs. 50,000 for one girl child or Rs. 25,000 each for two girl children in a nationalized bank upon parental family planning.",
+      "Answer_MR": "एका मुलीच्या जन्मानंतर नसबंदी केल्यास रु. ५०,००० आणि दोन मुलींनंतर नसबंदी केल्यास दोन्ही मुलींच्या नावे प्रत्येकी रु. २५,००० ची मुदत ठेव (FD) ठेवली जाते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Official_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S010_Q02",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Question_EN": "When can the maturity amount be withdrawn?",
+      "Question_MR": "मुदत ठेवीची रक्कम कधी काढता येते?",
+      "Answer_EN": "The accumulated maturity payout is released when the girl child attains 18 years of age, provided she is unmarried and has passed the 10th standard.",
+      "Answer_MR": "मुलगी १८ वर्षांची झाल्यावर, ती अविवाहित असावी आणि तिने किमान १० वी परीक्षा उत्तीर्ण केलेली असणे आवश्यक आहे; त्यानंतर संपूर्ण रक्कम व्याजासह मिळते.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Official_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S010_Q03",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Question_EN": "What is the family income limit for Majhi Kanya Bhagyashree Yojana?",
+      "Question_MR": "या योजनेसाठी वार्षिक उत्पन्न मर्यादा किती आहे?",
+      "Answer_EN": "The annual family income must not exceed Rs. 7,50,000 per annum.",
+      "Answer_MR": "कुटुंबाचे एकत्रित वार्षिक उत्पन्न रु. ७,५०,००० च्या मर्यादेत असावे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "Aaple_Sarkar_Services_Portal_Overview.pdf (p. 2)"
+    },
+    {
+      "FAQ_ID": "S010_Q04",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Question_EN": "What is the deadline for parents to undergo sterilization after child birth?",
+      "Question_MR": "मुलीच्या जन्मानंतर पालकांनी कुटुंब नियोजन शस्त्रक्रिया करण्याची मुदत काय आहे?",
+      "Answer_EN": "Parents must undergo sterilization within 1 year of the birth of the first girl child, or within 6 months of the birth of the second girl child.",
+      "Answer_MR": "एका मुलीच्या जन्मानंतर १ वर्षाच्या आत, अथवा दुसऱ्या मुलीच्या जन्मानंतर ६ महिन्यांच्या आत नसबंदी शस्त्रक्रिया करणे बंधनकारक आहे.",
+      "Topic_Category": "Eligibility",
+      "Source_Reference": "WCD_Department_Official_Portal.pdf (p. 3)"
+    },
+    {
+      "FAQ_ID": "S010_Q05",
+      "Scheme_ID": "S010",
+      "Scheme_Name": "Majhi Kanya Bhagyashree Yojana",
+      "Question_EN": "Can interest on the fixed deposit be utilized for intermediate education expenses?",
+      "Question_MR": "मुदत ठेवीवरील व्याज मुलीच्या शिक्षणासाठी दरम्यानच्या काळात वापरता येते का?",
+      "Answer_EN": "Yes, periodic interest accrued can be withdrawn at age 6 and age 12 exclusively to fund the girl child's school education and nutritional care.",
+      "Answer_MR": "होय, मुलगी ६ वर्षांची झाल्यावर व १२ वर्षांची झाल्यावर जमा झालेले व्याज तिच्या शैक्षणिक खर्चासाठी काढण्याची तरतूद आहे.",
+      "Topic_Category": "Benefits",
+      "Source_Reference": "WCD_Department_Official_Portal.pdf (p. 4)"
+    }
+  ]
+}
