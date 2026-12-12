@@ -24,7 +24,8 @@ load_dotenv(dotenv_path=BASE_DIR / ".env")
 GEMINI_API_KEY       = os.getenv("GEMINI_API_KEY", "")
 GEMINI_MODEL         = os.getenv("GEMINI_MODEL", "gemini-2.5-flash")
 EMBEDDING_MODEL_NAME = os.getenv("EMBEDDING_MODEL", "paraphrase-multilingual-MiniLM-L12-v2")
-LOW_MEMORY_MODE      = os.getenv("LOW_MEMORY_MODE", "false").lower() in ("true", "1", "yes")
+_default_low_mem     = "true" if os.getenv("RENDER", "").lower() == "true" else "false"
+LOW_MEMORY_MODE      = os.getenv("LOW_MEMORY_MODE", _default_low_mem).lower() in ("true", "1", "yes")
 
 # ── Dataset Directories ───────────────────────────────────────────────────────
 # Prefer the database/ junction if it exists, fall back to root-level directory
